@@ -1,0 +1,4179 @@
+{
+  "products": [
+    {
+      "id": "prod-iphone15-magsafe-kit",
+      "sku": "PM-PHN-1501",
+      "name": "MagArmor Magnetic Case & 15W Qi2 Charger Kit",
+      "slug": "magarmor-magnetic-case-15w-qi2-charger-kit",
+      "brand": "Anker",
+      "modelNumber": "AK-Q2-1501",
+      "categorySlug": "smartphones-accessories",
+      "subcategory": "Phone Cases",
+      "buyingPrice": 3100,
+      "sellingPrice": 4800,
+      "originalPrice": 5600,
+      "stockQuantity": 28,
+      "stockReceived": 30,
+      "stockSold": 2,
+      "lowStockThreshold": 6,
+      "supplierName": "East Africa Tech Distribution",
+      "shortDescription": "Aramid-textured shockproof magnetic case paired with a 15W Qi2 magnetic fast wireless charging pad.",
+      "specs": [
+        {
+          "label": "Charging Output",
+          "value": "15W Qi2 Magnetic Fast Charge"
+        },
+        {
+          "label": "Drop Rating",
+          "value": "3.0m Military Grade MIL-STD-810G"
+        },
+        {
+          "label": "Input Connector",
+          "value": "USB-C PD 20W+"
+        },
+        {
+          "label": "Compatibility",
+          "value": "iPhone 13 / 14 / 15 / 16 Series & MagSafe Android Rings"
+        }
+      ],
+      "warranty": "12 Months Plug Me Official Warranty",
+      "variations": [
+        {
+          "name": "Device Fit",
+          "options": [
+            "iPhone 15 Pro",
+            "iPhone 15 Pro Max",
+            "iPhone 16 Pro",
+            "Samsung S24 Ultra"
+          ]
+        },
+        {
+          "name": "Finish",
+          "options": [
+            "Midnight Navy",
+            "Obsidian Black"
+          ]
+        }
+      ],
+      "compatibleCategories": [
+        "power-charging",
+        "smartphones-accessories"
+      ],
+      "primaryImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+      "images": [
+        "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg"
+      ],
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "isFeatured": true,
+      "isSpecialOffer": true,
+      "isTrending": true,
+      "rating": 4.9,
+      "reviewCount": 0,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    },
+    {
+      "id": "prod-soundcore-anc-earbuds",
+      "sku": "PM-AUD-4022",
+      "name": "SoundCore Liberty Pro ANC Wireless Earbuds",
+      "slug": "soundcore-liberty-pro-anc-wireless-earbuds",
+      "brand": "SoundCore",
+      "modelNumber": "SC-L4P-2026",
+      "categorySlug": "audio-entertainment",
+      "subcategory": "Wireless Earbuds",
+      "buyingPrice": 6200,
+      "sellingPrice": 9500,
+      "originalPrice": 11200,
+      "stockQuantity": 22,
+      "stockReceived": 25,
+      "stockSold": 3,
+      "lowStockThreshold": 5,
+      "supplierName": "Nairobi Sound Imports",
+      "shortDescription": "Adaptive 48dB active noise cancellation, LDAC Hi-Res wireless audio, and 40-hour total battery life.",
+      "specs": [
+        {
+          "label": "Noise Cancellation",
+          "value": "Adaptive Hybrid ANC (-48dB)"
+        },
+        {
+          "label": "Battery Life",
+          "value": "10h Buds / 40h With Case (USB-C & Qi)"
+        },
+        {
+          "label": "Bluetooth",
+          "value": "Bluetooth 5.3 Multipoint"
+        },
+        {
+          "label": "Water Resistance",
+          "value": "IPX5 Sweat & Rainproof"
+        }
+      ],
+      "warranty": "18 Months Manufacturer Warranty",
+      "variations": [
+        {
+          "name": "Color",
+          "options": [
+            "Matte Obsidian",
+            "Midnight Blue"
+          ]
+        }
+      ],
+      "compatibleCategories": [
+        "smartphones-accessories",
+        "power-charging"
+      ],
+      "primaryImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+      "images": [
+        "/src/assets/images/hero_audio_earbuds_1797334107085.jpg"
+      ],
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "isFeatured": true,
+      "isSpecialOffer": true,
+      "isTrending": true,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    },
+    {
+      "id": "prod-gan-65w-powerpack",
+      "sku": "PM-PWR-6520",
+      "name": "VoltMax 20000mAh 65W PD Power Bank & GaN Bundle",
+      "slug": "voltmax-20000mah-65w-pd-power-bank-gan-bundle",
+      "brand": "Ugreen",
+      "modelNumber": "UG-PB20-65W",
+      "categorySlug": "power-charging",
+      "subcategory": "Power Banks",
+      "buyingPrice": 5400,
+      "sellingPrice": 8200,
+      "originalPrice": 9500,
+      "stockQuantity": 34,
+      "stockReceived": 35,
+      "stockSold": 1,
+      "lowStockThreshold": 8,
+      "supplierName": "East Africa Tech Distribution",
+      "shortDescription": "Laptop-grade 65W USB-C Power Delivery bank with smart digital wattage display, 65W GaN wall plug, and 100W braided cable.",
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "20,000mAh / 74Wh (Airline Safe)"
+        },
+        {
+          "label": "Max Output",
+          "value": "65W USB-C PD + 22.5W USB-A"
+        },
+        {
+          "label": "Wall Adapter",
+          "value": "UK 3-Pin 65W GaN Fast Charger"
+        },
+        {
+          "label": "Cable Included",
+          "value": "1.5m 100W E-Marker Braided USB-C"
+        }
+      ],
+      "warranty": "12 Months Replacement Warranty",
+      "variations": [
+        {
+          "name": "Bundle",
+          "options": [
+            "Power Bank + 65W GaN + Cable",
+            "Power Bank Only"
+          ]
+        }
+      ],
+      "compatibleCategories": [
+        "smartphones-accessories",
+        "computer-accessories"
+      ],
+      "primaryImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+      "images": [
+        "/src/assets/images/hero_power_charging_1797334106770.jpg"
+      ],
+      "isNewArrival": false,
+      "isBestSeller": true,
+      "isFeatured": true,
+      "isSpecialOffer": true,
+      "isTrending": true,
+      "rating": 4.9,
+      "reviewCount": 0,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    },
+    {
+      "id": "prod-titanium-amoled-watch",
+      "sku": "PM-WRB-8810",
+      "name": "Chronos Titanium AMOLED Smartwatch (GPS + Calls)",
+      "slug": "chronos-titanium-amoled-smartwatch",
+      "brand": "Amazfit",
+      "modelNumber": "AMZ-CHR-46",
+      "categorySlug": "smart-gadgets-wearables",
+      "subcategory": "Smartwatches",
+      "buyingPrice": 10800,
+      "sellingPrice": 15900,
+      "originalPrice": 18500,
+      "stockQuantity": 15,
+      "stockReceived": 16,
+      "stockSold": 1,
+      "lowStockThreshold": 4,
+      "supplierName": "Nairobi Wearable Hub",
+      "shortDescription": "Sapphire-glass 1.43-inch AMOLED display in a brushed titanium alloy frame with Bluetooth calling and 14-day battery.",
+      "specs": [
+        {
+          "label": "Display",
+          "value": "1.43\" 466x466 AMOLED Always-On"
+        },
+        {
+          "label": "Sensors",
+          "value": "Dual-Band GPS, Heart Rate, SpO2"
+        },
+        {
+          "label": "Water Rating",
+          "value": "5 ATM Swim-Ready"
+        },
+        {
+          "label": "Battery Life",
+          "value": "Up to 14 Days Typical Use"
+        }
+      ],
+      "warranty": "12 Months Official Warranty",
+      "variations": [
+        {
+          "name": "Strap",
+          "options": [
+            "Slate Fluoroelastomer",
+            "Navy Woven Nylon"
+          ]
+        }
+      ],
+      "compatibleCategories": [
+        "power-charging",
+        "smartphones-accessories"
+      ],
+      "primaryImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+      "images": [
+        "/src/assets/images/product_smartwatch_pro_1797334108986.jpg"
+      ],
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "isSpecialOffer": false,
+      "isTrending": true,
+      "rating": 4.7,
+      "reviewCount": 0,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    },
+    {
+      "id": "prod-pro-mechanical-gaming-kit",
+      "sku": "PM-GAM-7501",
+      "name": "Apex 75% Hot-Swap Mechanical Keyboard & Tri-Mode Controller",
+      "slug": "apex-75-mechanical-keyboard-controller",
+      "brand": "Keychron",
+      "modelNumber": "KC-APX-75",
+      "categorySlug": "gaming-accessories",
+      "subcategory": "Gaming Keyboards",
+      "buyingPrice": 8900,
+      "sellingPrice": 13500,
+      "originalPrice": 15000,
+      "stockQuantity": 14,
+      "stockReceived": 14,
+      "stockSold": 0,
+      "lowStockThreshold": 4,
+      "supplierName": "Kenya Esports Hardware",
+      "shortDescription": "Gasket-mounted aluminum mechanical keyboard with rotary knob paired with a low-latency wireless Hall-effect controller.",
+      "specs": [
+        {
+          "label": "Connectivity",
+          "value": "2.4GHz Wireless, Bluetooth 5.1, USB-C Coiled"
+        },
+        {
+          "label": "Switches",
+          "value": "Pre-Lubed Linear Red (Hot-Swappable)"
+        },
+        {
+          "label": "Polling Rate",
+          "value": "1000Hz Wired & 2.4GHz"
+        },
+        {
+          "label": "Compatibility",
+          "value": "Windows, macOS, PS5/PC/Android"
+        }
+      ],
+      "warranty": "12 Months Hardware Warranty",
+      "variations": [
+        {
+          "name": "Edition",
+          "options": [
+            "Keyboard + Controller Combo",
+            "75% Keyboard Only"
+          ]
+        }
+      ],
+      "compatibleCategories": [
+        "computer-accessories",
+        "audio-entertainment"
+      ],
+      "primaryImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+      "images": [
+        "/src/assets/images/product_gaming_gear_1797334106859.jpg"
+      ],
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "isFeatured": true,
+      "isSpecialOffer": false,
+      "isTrending": true,
+      "rating": 4.9,
+      "reviewCount": 0,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    },
+    {
+      "id": "prod-alu-workstation-dock-kit",
+      "sku": "PM-CMP-9100",
+      "name": "ProDesk Aluminum Riser, 8-in-1 USB-C Hub & Precision Mouse",
+      "slug": "prodesk-aluminum-riser-usbc-hub-mouse",
+      "brand": "Satechi",
+      "modelNumber": "ST-PD8-9100",
+      "categorySlug": "computer-accessories",
+      "subcategory": "USB Hubs",
+      "buyingPrice": 7200,
+      "sellingPrice": 11400,
+      "originalPrice": 13200,
+      "stockQuantity": 19,
+      "stockReceived": 20,
+      "stockSold": 1,
+      "lowStockThreshold": 5,
+      "supplierName": "East Africa Tech Distribution",
+      "shortDescription": "Ergonomic CNC aluminum laptop stand bundled with a 4K60Hz HDMI 8-in-1 USB-C hub and multi-device ergonomic mouse.",
+      "specs": [
+        {
+          "label": "Hub Ports",
+          "value": "4K60Hz HDMI, 100W PD, Gigabit LAN, SD/TF, 3x USB 3.2"
+        },
+        {
+          "label": "Stand Material",
+          "value": "4mm Anodized 6061 Aluminum"
+        },
+        {
+          "label": "Mouse DPI",
+          "value": "4000 DPI Quiet-Click Multi-Host"
+        },
+        {
+          "label": "Compatibility",
+          "value": "MacBook Pro/Air, Dell XPS, ThinkPad, iPad Pro"
+        }
+      ],
+      "warranty": "12 Months Official Warranty",
+      "variations": [
+        {
+          "name": "Color",
+          "options": [
+            "Space Grey",
+            "Silver Alloy"
+          ]
+        }
+      ],
+      "compatibleCategories": [
+        "networking-connectivity",
+        "home-office-electronics"
+      ],
+      "primaryImage": "/src/assets/images/product_computer_hub_1797334107377.jpg",
+      "images": [
+        "/src/assets/images/product_computer_hub_1797334107377.jpg"
+      ],
+      "isNewArrival": false,
+      "isBestSeller": true,
+      "isFeatured": true,
+      "isSpecialOffer": true,
+      "isTrending": false,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    },
+    {
+      "id": "prod-wifi6-ax3000-router",
+      "sku": "PM-NET-3000",
+      "name": "AX3000 Dual-Band Wi-Fi 6 Gigabit Router & Cat6 Patch Kit",
+      "slug": "ax3000-wifi-6-gigabit-router",
+      "brand": "TP-Link",
+      "modelNumber": "TP-AX55-KE",
+      "categorySlug": "networking-connectivity",
+      "subcategory": "Wi-Fi Routers",
+      "buyingPrice": 6800,
+      "sellingPrice": 9800,
+      "stockQuantity": 16,
+      "stockReceived": 16,
+      "stockSold": 0,
+      "lowStockThreshold": 4,
+      "supplierName": "Nairobi Net Systems",
+      "shortDescription": "Next-gen Wi-Fi 6 speeds up to 3Gbps with OFDMA, 4 high-gain antennas, and Gigabit Ethernet ports for Kenyan fibre.",
+      "specs": [
+        {
+          "label": "Wi-Fi Standard",
+          "value": "Wi-Fi 6 (802.11ax) Dual Band"
+        },
+        {
+          "label": "Speed",
+          "value": "2402 Mbps (5GHz) + 574 Mbps (2.4GHz)"
+        },
+        {
+          "label": "Ports",
+          "value": "1x Gigabit WAN + 4x Gigabit LAN"
+        },
+        {
+          "label": "Included",
+          "value": "2m Cat6 Flat Shielded Ethernet Cable"
+        }
+      ],
+      "warranty": "24 Months Warranty",
+      "variations": [
+        {
+          "name": "Plug Type",
+          "options": [
+            "UK 3-Pin Kenya Standard"
+          ]
+        }
+      ],
+      "compatibleCategories": [
+        "computer-accessories",
+        "home-office-electronics"
+      ],
+      "primaryImage": "/src/assets/images/product_computer_hub_1797334107377.jpg",
+      "images": [
+        "/src/assets/images/product_computer_hub_1797334107377.jpg"
+      ],
+      "isNewArrival": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isSpecialOffer": false,
+      "isTrending": true,
+      "rating": 4.7,
+      "reviewCount": 0,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    },
+    {
+      "id": "prod-mini-ups-desk-fan",
+      "sku": "PM-HOF-2205",
+      "name": "Lumina Desk Organizer Lamp + Mini Router UPS 10400mAh",
+      "slug": "lumina-desk-lamp-mini-router-ups",
+      "brand": "Baseus",
+      "modelNumber": "BS-HO-2205",
+      "categorySlug": "home-office-electronics",
+      "subcategory": "Office Electronics",
+      "buyingPrice": 3600,
+      "sellingPrice": 5400,
+      "originalPrice": 6200,
+      "stockQuantity": 25,
+      "stockReceived": 25,
+      "stockSold": 0,
+      "lowStockThreshold": 5,
+      "supplierName": "East Africa Tech Distribution",
+      "shortDescription": "Keep your Wi-Fi router running during power outages with a 10400mAh DC Mini UPS paired with a USB-C magnetic desk organizer.",
+      "specs": [
+        {
+          "label": "Mini UPS Output",
+          "value": "9V / 12V DC + 5V USB (Up to 8h Router Backup)"
+        },
+        {
+          "label": "Battery Capacity",
+          "value": "10,400mAh LiFePO4 Long-Life Cells"
+        },
+        {
+          "label": "Desk Unit",
+          "value": "Foldable LED Task Lamp with Pen & Phone Dock"
+        }
+      ],
+      "warranty": "12 Months Warranty",
+      "variations": [
+        {
+          "name": "Voltage",
+          "options": [
+            "12V / 9V Dual-DC Standard"
+          ]
+        }
+      ],
+      "compatibleCategories": [
+        "networking-connectivity",
+        "power-charging"
+      ],
+      "primaryImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+      "images": [
+        "/src/assets/images/hero_power_charging_1797334106770.jpg"
+      ],
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "isSpecialOffer": true,
+      "isTrending": false,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    },
+    {
+      "id": "prod-creator-3axis-gimbal",
+      "sku": "PM-CAM-3100",
+      "name": "CineTrack 3-Axis AI Smartphone Gimbal & Bi-Color LED Kit",
+      "slug": "cinetrack-3-axis-ai-smartphone-gimbal-led-kit",
+      "brand": "Hohem",
+      "modelNumber": "HM-CT3-AI",
+      "categorySlug": "cameras-photography",
+      "subcategory": "Smartphone Gimbals",
+      "buyingPrice": 9200,
+      "sellingPrice": 13800,
+      "originalPrice": 15900,
+      "stockQuantity": 12,
+      "stockReceived": 12,
+      "stockSold": 0,
+      "lowStockThreshold": 3,
+      "supplierName": "Nairobi Creator Optics",
+      "shortDescription": "Motorized 3-axis stabilizer with magnetic AI face-tracking sensor, fill light, and 13-hour battery for mobile creators.",
+      "specs": [
+        {
+          "label": "Stabilization",
+          "value": "3-Axis Brushless Gimbal + AI Vision Sensor"
+        },
+        {
+          "label": "Fill Light",
+          "value": "CCT 2700K–6500K + RGB Ambient Mode"
+        },
+        {
+          "label": "Battery Runtime",
+          "value": "Up to 13 Hours (USB-C Fast Charge)"
+        }
+      ],
+      "warranty": "12 Months Official Warranty",
+      "variations": [
+        {
+          "name": "Edition",
+          "options": [
+            "Gimbal + AI Light + Tripod"
+          ]
+        }
+      ],
+      "compatibleCategories": [
+        "smartphones-accessories",
+        "audio-entertainment"
+      ],
+      "primaryImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+      "images": [
+        "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg"
+      ],
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "isSpecialOffer": true,
+      "isTrending": true,
+      "rating": 4.9,
+      "reviewCount": 0,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    },
+    {
+      "id": "prod-smart-4k-projector",
+      "sku": "PM-HOM-4090",
+      "name": "VisionBeam Smart 1080P Portable Wi-Fi Projector & Surge Strip",
+      "slug": "visionbeam-smart-portable-wifi-projector",
+      "brand": "Anker",
+      "modelNumber": "AK-VB-1080",
+      "categorySlug": "home-electronics",
+      "subcategory": "Smart Projectors",
+      "buyingPrice": 18500,
+      "sellingPrice": 25900,
+      "originalPrice": 29500,
+      "stockQuantity": 9,
+      "stockReceived": 10,
+      "stockSold": 1,
+      "lowStockThreshold": 3,
+      "supplierName": "East Africa Tech Distribution",
+      "shortDescription": "Auto-keystone Full HD portable home cinema projector with dual-band Wi-Fi casting and built-in stereo speakers.",
+      "specs": [
+        {
+          "label": "Resolution",
+          "value": "Native 1080P Full HD (4K Input Supported)"
+        },
+        {
+          "label": "Wireless",
+          "value": "Dual-Band Wi-Fi & Bluetooth 5.1 Speaker Mode"
+        },
+        {
+          "label": "Included",
+          "value": "UK 3-Pin Smart Surge Protector Strip"
+        }
+      ],
+      "warranty": "12 Months Official Warranty",
+      "variations": [
+        {
+          "name": "Color",
+          "options": [
+            "Matte Forest Black"
+          ]
+        }
+      ],
+      "compatibleCategories": [
+        "audio-entertainment",
+        "home-office-electronics"
+      ],
+      "primaryImage": "/src/assets/images/product_computer_hub_1797334107377.jpg",
+      "images": [
+        "/src/assets/images/product_computer_hub_1797334107377.jpg"
+      ],
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "isSpecialOffer": true,
+      "isTrending": false,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    },
+    {
+      "id": "prod-car-65w-magsafe-kit",
+      "sku": "PM-CAR-6502",
+      "name": "DriveCharge 65W Dual USB-C Car Fast Charger + MagSafe Dash Mount",
+      "slug": "drivecharge-65w-car-charger-magsafe-mount",
+      "brand": "Baseus",
+      "modelNumber": "BS-DC-65W",
+      "categorySlug": "car-accessories",
+      "subcategory": "Car Fast Chargers",
+      "buyingPrice": 2400,
+      "sellingPrice": 3900,
+      "originalPrice": 4600,
+      "stockQuantity": 32,
+      "stockReceived": 32,
+      "stockSold": 0,
+      "lowStockThreshold": 6,
+      "supplierName": "East Africa Tech Distribution",
+      "shortDescription": "Alloy 65W PD car cigarette-lighter adapter paired with a vibration-proof MagSafe air-vent & dash magnetic phone holder.",
+      "specs": [
+        {
+          "label": "Car Output",
+          "value": "65W USB-C PD + 30W QC 4.0 USB-A"
+        },
+        {
+          "label": "Mount Grip",
+          "value": "N52 Dual-Ring Neodymium Magnets"
+        },
+        {
+          "label": "Voltage Input",
+          "value": "12V–24V Cars & Commercial Trucks"
+        }
+      ],
+      "warranty": "12 Months Replacement Warranty",
+      "variations": [
+        {
+          "name": "Mount Style",
+          "options": [
+            "Vent + Dash Dual Base"
+          ]
+        }
+      ],
+      "compatibleCategories": [
+        "smartphones-accessories",
+        "power-charging"
+      ],
+      "primaryImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+      "images": [
+        "/src/assets/images/hero_power_charging_1797334106770.jpg"
+      ],
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "isSpecialOffer": true,
+      "isTrending": true,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-audio",
+      "slug": "audio-entertainment",
+      "name": "Audio & Headphones",
+      "description": "ANC wireless earbuds, Bluetooth speakers, studio headphones, gaming headsets, condenser mics, and soundbars.",
+      "subcategories": [
+        "Wireless Earbuds",
+        "Headphones",
+        "Bluetooth Speakers",
+        "Gaming Headsets",
+        "Microphones",
+        "Soundbars",
+        "Portable Audio Devices"
+      ],
+      "sortOrder": 1
+    },
+    {
+      "id": "cat-power",
+      "slug": "power-charging",
+      "name": "Power Banks & Charging",
+      "description": "High-capacity PD power banks, GaN wall chargers, multi-port desktop stations, surge extension sockets, and braided USB cables.",
+      "subcategories": [
+        "Power Banks",
+        "Wall Chargers",
+        "Fast Charging Adapters",
+        "USB Cables",
+        "Multi-Port Chargers",
+        "Extension Sockets",
+        "Rechargeable Gadgets"
+      ],
+      "sortOrder": 2
+    },
+    {
+      "id": "cat-smartphones",
+      "slug": "smartphones-accessories",
+      "name": "Phone Accessories",
+      "description": "Flagship smartphones, MagSafe cases, tempered glass, fast chargers, cables, holders, OTG adapters, and memory cards.",
+      "subcategories": [
+        "Smartphones",
+        "Phone Cases",
+        "Screen Protectors",
+        "Fast Chargers",
+        "Charging Cables",
+        "Wireless Chargers",
+        "Phone Holders",
+        "OTG Adapters",
+        "Memory Cards"
+      ],
+      "sortOrder": 3
+    },
+    {
+      "id": "cat-wearables",
+      "slug": "smart-gadgets-wearables",
+      "name": "Smart Watches",
+      "description": "AMOLED smartwatches, fitness bands, smart home plugs, RGBIC ambient lighting, and Bluetooth item trackers.",
+      "subcategories": [
+        "Smartwatches",
+        "Fitness Trackers",
+        "Watch Straps & Chargers",
+        "Tracking Devices",
+        "Portable Smart Gadgets"
+      ],
+      "sortOrder": 4
+    },
+    {
+      "id": "cat-home-office",
+      "slug": "home-office-electronics",
+      "name": "Smart & Office Gadgets",
+      "description": "Rechargeable desk fans, cable organizers, ergonomic desk lamps, mini UPS units, and smart office electronics.",
+      "subcategories": [
+        "Office Electronics",
+        "Mini UPS",
+        "Desk Accessories",
+        "LED Smart Lighting",
+        "Electronic Organizers"
+      ],
+      "sortOrder": 5
+    },
+    {
+      "id": "cat-computer",
+      "slug": "computer-accessories",
+      "name": "Computer Accessories",
+      "description": "Mechanical keyboards, ergonomic wireless mice, aluminum laptop stands, USB-C hubs, webcams, laptop bags, and SSDs.",
+      "subcategories": [
+        "Keyboards",
+        "Wireless Mice",
+        "Laptop Stands",
+        "USB Hubs",
+        "HDMI Adapters",
+        "Webcams",
+        "Laptop Bags",
+        "Cooling Pads",
+        "Storage Devices"
+      ],
+      "sortOrder": 6
+    },
+    {
+      "id": "cat-gaming",
+      "slug": "gaming-accessories",
+      "name": "Gaming Accessories",
+      "description": "Dual-mode wireless controllers, hot-swappable mechanical keyboards, lightweight gaming mice, and 7.1 surround headsets.",
+      "subcategories": [
+        "Game Controllers",
+        "Gaming Keyboards",
+        "Gaming Mice",
+        "Gaming Headsets",
+        "Gaming Accessories"
+      ],
+      "sortOrder": 7
+    },
+    {
+      "id": "cat-cameras",
+      "slug": "cameras-photography",
+      "name": "Cameras & Photography",
+      "description": "Smartphone gimbals, RGB creator ring lights, wireless lapel mics, carbon tripods, and action camera kits.",
+      "subcategories": [
+        "Smartphone Gimbals",
+        "Ring Lights & LED Panels",
+        "Creator Microphones",
+        "Tripods & Mounts",
+        "Memory & Storage"
+      ],
+      "sortOrder": 8
+    },
+    {
+      "id": "cat-home-electronics",
+      "slug": "home-electronics",
+      "name": "Home Electronics",
+      "description": "Smart Wi-Fi power strips, portable mini projectors, rechargeable home fans, and TV streaming sticks.",
+      "subcategories": [
+        "Smart Projectors",
+        "Smart Plugs & Strips",
+        "Portable Fans",
+        "TV Streaming Devices",
+        "Home Technology"
+      ],
+      "sortOrder": 9
+    },
+    {
+      "id": "cat-car",
+      "slug": "car-accessories",
+      "name": "Car Accessories",
+      "description": "65W USB-C car fast chargers, MagSafe dashboard mounts, Bluetooth FM transmitters, dash cams, and portable tire inflators.",
+      "subcategories": [
+        "Car Fast Chargers",
+        "Magnetic Phone Mounts",
+        "Dash Cameras",
+        "Bluetooth FM Transmitters",
+        "Portable Inflators"
+      ],
+      "sortOrder": 10
+    },
+    {
+      "id": "cat-networking",
+      "slug": "networking-connectivity",
+      "name": "Networking & Connectivity",
+      "description": "Dual-band Wi-Fi 6 routers, Gigabit Ethernet cables, 4K HDMI 2.1 cables, Bluetooth 5.3 dongles, and USB network adapters.",
+      "subcategories": [
+        "Wi-Fi Routers",
+        "Network Adapters",
+        "Ethernet Cables",
+        "Bluetooth Adapters",
+        "HDMI Cables"
+      ],
+      "sortOrder": 11
+    }
+  ],
+  "deliveryZones": [
+    {
+      "id": "zone-nairobi-cbd",
+      "name": "Nairobi CBD & Pick-Up Point",
+      "county": "Nairobi",
+      "fee": 150,
+      "freeThreshold": 10000,
+      "estimatedTime": "Same Day (1–3 Hours)",
+      "pickupAvailable": true,
+      "partnerName": "Plug Me Rider Express",
+      "instructions": "Same-day dispatch via dedicated CBD rider or walk-in collection.",
+      "lat": -1.286389,
+      "lng": 36.817223
+    },
+    {
+      "id": "zone-nairobi-suburbs",
+      "name": "Nairobi Estates & Suburbs (Westlands, Kilimani, Karen, Roysambu)",
+      "county": "Nairobi",
+      "fee": 300,
+      "freeThreshold": 12000,
+      "estimatedTime": "Same Day (2–5 Hours)",
+      "pickupAvailable": false,
+      "partnerName": "Plug Me Rider Express",
+      "instructions": "Doorstep rider delivery across Nairobi County.",
+      "lat": -1.2647,
+      "lng": 36.8019
+    },
+    {
+      "id": "zone-kiambu",
+      "name": "Kiambu County (Thika, Ruiru, Kikuyu, Kiambu Town)",
+      "county": "Kiambu",
+      "fee": 400,
+      "freeThreshold": 15000,
+      "estimatedTime": "Same / Next Day",
+      "pickupAvailable": false,
+      "partnerName": "Super Metro Parcel / Rider",
+      "instructions": "Express dispatch along Thika Road, Waiyaki Way & Kiambu Road.",
+      "lat": -1.1714,
+      "lng": 36.8356
+    },
+    {
+      "id": "zone-machakos",
+      "name": "Machakos County (Syokimau, Mlolongo, Machakos Town)",
+      "county": "Machakos",
+      "fee": 450,
+      "freeThreshold": 15000,
+      "estimatedTime": "Next Business Day",
+      "pickupAvailable": false,
+      "partnerName": "Wells Fargo / Rider",
+      "instructions": "Reliable courier delivery to Syokimau, Athi River & Machakos.",
+      "lat": -1.5177,
+      "lng": 37.2634
+    },
+    {
+      "id": "zone-kajiado",
+      "name": "Kajiado County (Rongai, Kitengela, Ngong, Kajiado)",
+      "county": "Kajiado",
+      "fee": 450,
+      "freeThreshold": 15000,
+      "estimatedTime": "Next Business Day",
+      "pickupAvailable": false,
+      "partnerName": "Plug Me Courier Partner",
+      "instructions": "Daily dispatch to Rongai, Ngong, and Kitengela.",
+      "lat": -1.3964,
+      "lng": 36.7438
+    },
+    {
+      "id": "zone-upcountry",
+      "name": "Other Counties & Towns (Mombasa, Kisumu, Nakuru, Eldoret, Nyeri)",
+      "county": "National",
+      "fee": 550,
+      "freeThreshold": 20000,
+      "estimatedTime": "1–2 Business Days",
+      "pickupAvailable": false,
+      "partnerName": "G4S / Fargo Courier",
+      "instructions": "Insured overnight parcel delivery to all 47 counties across Kenya.",
+      "lat": -0.3031,
+      "lng": 36.08
+    }
+  ],
+  "deliveryHours": {
+    "timezone": "Africa/Nairobi",
+    "paused": false,
+    "pauseNotice": "Deliveries are temporarily paused. Scheduled orders will resume on the next active window.",
+    "closingSoonThresholdMinutes": 60,
+    "preparationMinutes": 45,
+    "slotDurationMinutes": 120,
+    "maxDeliveriesPerSlot": 8,
+    "advanceBookingDays": 7,
+    "weeklyHours": {
+      "monday": {
+        "enabled": true,
+        "openTime": "08:00",
+        "closeTime": "20:00",
+        "sameDayCutoff": "16:30"
+      },
+      "tuesday": {
+        "enabled": true,
+        "openTime": "08:00",
+        "closeTime": "20:00",
+        "sameDayCutoff": "16:30"
+      },
+      "wednesday": {
+        "enabled": true,
+        "openTime": "08:00",
+        "closeTime": "20:00",
+        "sameDayCutoff": "16:30"
+      },
+      "thursday": {
+        "enabled": true,
+        "openTime": "08:00",
+        "closeTime": "20:00",
+        "sameDayCutoff": "16:30"
+      },
+      "friday": {
+        "enabled": true,
+        "openTime": "08:00",
+        "closeTime": "20:00",
+        "sameDayCutoff": "16:30"
+      },
+      "saturday": {
+        "enabled": true,
+        "openTime": "09:00",
+        "closeTime": "18:00",
+        "sameDayCutoff": "15:00"
+      },
+      "sunday": {
+        "enabled": true,
+        "openTime": "10:00",
+        "closeTime": "16:00",
+        "sameDayCutoff": "13:30"
+      }
+    },
+    "publicHolidayHours": {
+      "enabled": true,
+      "openTime": "10:00",
+      "closeTime": "16:00",
+      "sameDayCutoff": "13:00"
+    },
+    "specialDates": [
+      {
+        "id": "sd-jamhuri",
+        "date": "2026-12-12",
+        "label": "Jamhuri Day Holiday",
+        "isPublicHoliday": true,
+        "enabled": true,
+        "openTime": "10:00",
+        "closeTime": "16:00",
+        "sameDayCutoff": "13:00"
+      },
+      {
+        "id": "sd-christmas",
+        "date": "2026-12-25",
+        "label": "Christmas Day",
+        "isPublicHoliday": true,
+        "enabled": false,
+        "openTime": "10:00",
+        "closeTime": "14:00",
+        "sameDayCutoff": "12:00"
+      },
+      {
+        "id": "sd-newyear",
+        "date": "2027-01-01",
+        "label": "New Year's Day",
+        "isPublicHoliday": true,
+        "enabled": false,
+        "openTime": "10:00",
+        "closeTime": "14:00",
+        "sameDayCutoff": "12:00"
+      }
+    ],
+    "zoneOverrides": [
+      {
+        "zoneId": "zone-nairobi-cbd",
+        "enabled": true,
+        "sameDayAvailable": true,
+        "openTime": "08:00",
+        "closeTime": "20:00",
+        "sameDayCutoff": "17:00",
+        "preparationMinutes": 30,
+        "estimatedWindowText": "Same Day (1–3 Hours)"
+      },
+      {
+        "zoneId": "zone-nairobi-suburbs",
+        "enabled": true,
+        "sameDayAvailable": true,
+        "openTime": "08:00",
+        "closeTime": "19:30",
+        "sameDayCutoff": "16:30",
+        "preparationMinutes": 45,
+        "estimatedWindowText": "Same Day (2–5 Hours)"
+      },
+      {
+        "zoneId": "zone-kiambu",
+        "enabled": true,
+        "sameDayAvailable": true,
+        "openTime": "08:30",
+        "closeTime": "18:30",
+        "sameDayCutoff": "15:00",
+        "preparationMinutes": 60,
+        "estimatedWindowText": "Same / Next Day"
+      },
+      {
+        "zoneId": "zone-machakos",
+        "enabled": true,
+        "sameDayAvailable": true,
+        "openTime": "08:30",
+        "closeTime": "18:00",
+        "sameDayCutoff": "14:30",
+        "preparationMinutes": 60,
+        "estimatedWindowText": "Same / Next Business Day"
+      },
+      {
+        "zoneId": "zone-kajiado",
+        "enabled": true,
+        "sameDayAvailable": true,
+        "openTime": "08:30",
+        "closeTime": "18:00",
+        "sameDayCutoff": "14:30",
+        "preparationMinutes": 60,
+        "estimatedWindowText": "Same / Next Business Day"
+      },
+      {
+        "zoneId": "zone-upcountry",
+        "enabled": true,
+        "sameDayAvailable": false,
+        "openTime": "08:00",
+        "closeTime": "17:00",
+        "sameDayCutoff": "14:00",
+        "preparationMinutes": 90,
+        "estimatedWindowText": "1–2 Business Days via Courier"
+      }
+    ],
+    "serviceOptions": {
+      "express": {
+        "enabled": true,
+        "label": "Express Priority Dispatch",
+        "description": "Priority rider dispatch inside your chosen Nairobi window",
+        "extraFee": 200,
+        "estimatedWindow": "1–2 Hours from confirmation"
+      },
+      "standard": {
+        "enabled": true,
+        "label": "Standard Delivery",
+        "description": "Reliable zone delivery within your selected 2-hour window",
+        "extraFee": 0,
+        "estimatedWindow": "Same Day / Next Day by zone"
+      },
+      "scheduled": {
+        "enabled": true,
+        "label": "Scheduled Date & Time Slot",
+        "description": "Reserve a guaranteed future date and exact delivery window",
+        "extraFee": 0,
+        "estimatedWindow": "Guaranteed inside reserved slot"
+      }
+    },
+    "updatedAt": "2026-12-17T10:46:23.084Z"
+  },
+  "coupons": [
+    {
+      "id": "coup-9ea30df4-cbf9-488b-8b87-757e0883a090",
+      "code": "XMAS124",
+      "discountPercent": 10,
+      "minSpend": 1000,
+      "active": true,
+      "expiresAt": "2027-12-31T23:59:59.000Z"
+    },
+    {
+      "id": "coup-power10",
+      "code": "POWER10",
+      "discountPercent": 10,
+      "minSpend": 5000,
+      "active": true,
+      "expiresAt": "2027-12-31T23:59:59.000Z"
+    }
+  ],
+  "promotions": [
+    {
+      "id": "promo-power-bundle",
+      "title": "Fast Charging & GaN Power Upgrade",
+      "description": "Save up to 15% when bundling 65W GaN chargers with 20,000mAh laptop-grade power banks.",
+      "discountText": "Save up to 15%",
+      "link": "/category/power-charging",
+      "startDate": "2026-01-01T00:00:00.000Z",
+      "endDate": "2027-12-31T23:59:59.000Z",
+      "type": "bundle"
+    },
+    {
+      "id": "promo-nairobi-express",
+      "title": "Same-Day Nairobi Express Dispatch",
+      "description": "Order before 4:00 PM EAT for same-day doorstep delivery across Nairobi CBD and suburbs.",
+      "discountText": "Free delivery over KES 10,000",
+      "link": "/delivery-returns",
+      "startDate": "2026-01-01T00:00:00.000Z",
+      "endDate": "2027-12-31T23:59:59.000Z",
+      "type": "special_offer"
+    }
+  ],
+  "dailyDeals": [
+    {
+      "id": "dd-gan-powerpack",
+      "productId": "prod-gan-65w-powerpack",
+      "dailyPrice": 7100,
+      "promoImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+      "promoVideoUrl": "",
+      "startDate": "2026-12-17T10:46:23.084Z",
+      "endDate": "2026-12-19T16:46:23.084Z",
+      "active": false,
+      "sortOrder": 1,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-21T11:43:52.869Z"
+    },
+    {
+      "id": "dd-magsafe-kit",
+      "productId": "prod-iphone15-magsafe-kit",
+      "dailyPrice": 4100,
+      "promoImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+      "promoVideoUrl": "",
+      "startDate": "2026-12-17T10:46:23.084Z",
+      "endDate": "2026-12-19T16:46:23.084Z",
+      "active": false,
+      "sortOrder": 2,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-21T11:43:52.869Z"
+    },
+    {
+      "id": "dd-workstation-dock",
+      "productId": "prod-alu-workstation-dock-kit",
+      "dailyPrice": 9900,
+      "promoImage": "/src/assets/images/product_computer_hub_1797334107377.jpg",
+      "promoVideoUrl": "",
+      "startDate": "2026-12-17T10:46:23.084Z",
+      "endDate": "2026-12-19T16:46:23.084Z",
+      "active": false,
+      "sortOrder": 3,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-21T11:43:52.869Z"
+    },
+    {
+      "id": "dd-mini-ups-lamp",
+      "productId": "prod-mini-ups-desk-fan",
+      "dailyPrice": 4650,
+      "promoImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+      "promoVideoUrl": "",
+      "startDate": "2026-12-17T10:46:23.084Z",
+      "endDate": "2026-12-19T16:46:23.084Z",
+      "active": false,
+      "sortOrder": 4,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-21T11:43:52.869Z"
+    },
+    {
+      "id": "dd-car-65w-kit",
+      "productId": "prod-car-65w-magsafe-kit",
+      "dailyPrice": 3250,
+      "promoImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+      "promoVideoUrl": "",
+      "startDate": "2026-12-17T10:46:23.084Z",
+      "endDate": "2026-12-19T16:46:23.084Z",
+      "active": false,
+      "sortOrder": 5,
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-21T11:43:52.869Z"
+    }
+  ],
+  "flashSales": [
+    {
+      "id": "fs-nairobi-lightning",
+      "title": "Nairobi Lightning Tech Drop",
+      "subtitle": "Limited-stock flash markdowns on audio, wearables, gaming, creator gear & Wi-Fi 6 hardware.",
+      "startDate": "2026-12-17T09:46:23.084Z",
+      "endDate": "2026-12-18T05:31:23.084Z",
+      "active": false,
+      "items": [
+        {
+          "productId": "prod-soundcore-anc-earbuds",
+          "flashPrice": 7800,
+          "allocatedQty": 12,
+          "soldQty": 3,
+          "sortOrder": 1
+        },
+        {
+          "productId": "prod-titanium-amoled-watch",
+          "flashPrice": 13400,
+          "allocatedQty": 8,
+          "soldQty": 2,
+          "sortOrder": 2
+        },
+        {
+          "productId": "prod-pro-mechanical-gaming-kit",
+          "flashPrice": 11200,
+          "allocatedQty": 10,
+          "soldQty": 4,
+          "sortOrder": 3
+        },
+        {
+          "productId": "prod-creator-3axis-gimbal",
+          "flashPrice": 11500,
+          "allocatedQty": 7,
+          "soldQty": 2,
+          "sortOrder": 4
+        },
+        {
+          "productId": "prod-wifi6-ax3000-router",
+          "flashPrice": 8200,
+          "allocatedQty": 9,
+          "soldQty": 1,
+          "sortOrder": 5
+        }
+      ],
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-21T11:43:52.869Z"
+    },
+    {
+      "id": "fs-home-cinema-upcoming",
+      "title": "Weekend Smart Home & Cinema Flash",
+      "subtitle": "Scheduled flash sale — activates automatically at scheduled start time.",
+      "startDate": "2026-12-18T10:46:23.084Z",
+      "endDate": "2026-12-19T10:46:23.084Z",
+      "active": false,
+      "items": [
+        {
+          "productId": "prod-smart-4k-projector",
+          "flashPrice": 21900,
+          "allocatedQty": 6,
+          "soldQty": 0,
+          "sortOrder": 1
+        }
+      ],
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-21T11:43:52.869Z"
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": "blog-power-banks-kenya",
+      "slug": "how-to-choose-fast-charging-power-bank-kenya",
+      "title": "How to Choose a Fast-Charging Power Bank for Laptops & Phones in Kenya",
+      "category": "Buying Guides",
+      "excerpt": "Understand USB-C Power Delivery (PD), watt-hour airline limits, and why 65W GaN banks keep your MacBook and phone running.",
+      "content": "Whether you are working remotely in Westlands, commuting through Nairobi, or travelling upcountry, reliable backup power is essential.\n\n1. Check Output Wattage, Not Just mAh: A 20,000mAh bank rated at 10W will trickle-charge slowly. Look for 22.5W–65W USB-C Power Delivery (PD) so you can charge smartphones to 50% in under 30 minutes and power laptops cleanly.\n\n2. Airline Safety: Stick to 20,000mAh (74Wh) or 27,000mAh (99.9Wh) models, which comply with JKIA carry-on regulations.\n\n3. Pair with a GaN Wall Charger: Using a 65W GaN wall plug recharges a 20,000mAh bank in under 2 hours instead of overnight.",
+      "featuredImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+      "relatedProductIds": [
+        "prod-gan-65w-powerpack",
+        "prod-mini-ups-desk-fan"
+      ],
+      "seoTitle": "Best Fast-Charging Power Banks in Kenya (2026 Buying Guide)",
+      "seoDescription": "Learn how to pick a genuine USB-C PD fast-charging power bank in Nairobi, Kenya.",
+      "published": true,
+      "author": "Plug Me Editorial Team",
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    },
+    {
+      "id": "blog-anc-earbuds-guide",
+      "slug": "anc-wireless-earbuds-vs-studio-headphones-nairobi",
+      "title": "ANC Wireless Earbuds vs Studio Headphones: Which Fits Your Daily Commute?",
+      "category": "Product Comparisons",
+      "excerpt": "Comparing active noise cancellation, microphone clarity on calls, and battery endurance for Kenyan commuters and creators.",
+      "content": "Choosing between pocket-sized wireless earbuds and over-ear studio headphones comes down to portability versus acoustic isolation.\n\nWireless Earbuds with Hybrid ANC excel during matatu rides, gym sessions, and quick calls thanks to IPX5 sweat resistance and 40-hour pocket cases.\n\nOver-ear studio headphones deliver deeper soundstage and all-day earcup comfort for remote work, editing, and long-haul flights.",
+      "featuredImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+      "relatedProductIds": [
+        "prod-soundcore-anc-earbuds"
+      ],
+      "seoTitle": "Wireless Earbuds vs Headphones – Plug Me Accessories Kenya",
+      "seoDescription": "Compare ANC wireless earbuds and studio headphones available in Nairobi.",
+      "published": true,
+      "author": "Plug Me Editorial Team",
+      "createdAt": "2026-12-17T10:46:23.084Z",
+      "updatedAt": "2026-12-17T10:46:23.084Z"
+    }
+  ],
+  "reviews": [],
+  "orders": [],
+  "sales": [],
+  "salesDocuments": [],
+  "payments": [],
+  "inventoryMovements": [],
+  "customers": [],
+  "newsletterSubscribers": [],
+  "websitePublished": {
+    "storeName": "PLUG ME ACCESSORIES",
+    "slogan": "POWER YOUR EVERYDAY.",
+    "logoText": "PLUG ME ACCESSORIES",
+    "announcementMessages": [
+      "Welcome to Plug Me Accessories",
+      "Discover the latest gadgets",
+      "Convenient shopping across Kenya",
+      "Secure payment and reliable delivery"
+    ],
+    "heroBanners": [
+      {
+        "id": "hero-1",
+        "campaignType": "Daily Deals",
+        "title": "VoltMax 20,000mAh 65W PD Power Bank & GaN Bundle",
+        "subtitle": "Laptop-grade USB-C Power Delivery backup with 65W UK GaN fast wall plug and 100W braided cable.",
+        "badgeText": "SAVE 14% · DAILY DEAL",
+        "featuredProductId": "prod-gan-65w-powerpack",
+        "productImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+        "previousPrice": 9500,
+        "discountedPrice": 8200,
+        "ctaText": "Shop Now",
+        "ctaLink": "/product/voltmax-20000mah-65w-pd-power-bank-gan-bundle",
+        "desktopImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+        "mobileImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+        "videoUrl": "",
+        "overlayOpacity": 0.52,
+        "startDate": "2026-01-01T00:00:00.000Z",
+        "endDate": "2027-12-31T23:59:59.000Z",
+        "active": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "hero-2",
+        "campaignType": "Best Sellers",
+        "title": "SoundCore Liberty Pro ANC Wireless Earbuds",
+        "subtitle": "Adaptive 48dB active noise cancellation, LDAC studio sound, and 40-hour total battery endurance.",
+        "badgeText": "15% OFF · BEST SELLER",
+        "featuredProductId": "prod-soundcore-anc-earbuds",
+        "productImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+        "previousPrice": 11200,
+        "discountedPrice": 9500,
+        "ctaText": "Shop Audio Deal",
+        "ctaLink": "/product/soundcore-liberty-pro-anc-wireless-earbuds",
+        "desktopImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+        "mobileImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+        "videoUrl": "",
+        "overlayOpacity": 0.55,
+        "startDate": "2026-01-01T00:00:00.000Z",
+        "endDate": "2027-12-31T23:59:59.000Z",
+        "active": true,
+        "sortOrder": 2
+      },
+      {
+        "id": "hero-3",
+        "campaignType": "Weekly Offers",
+        "title": "MagArmor Magnetic Case & 15W Qi2 Charger Kit",
+        "subtitle": "Military-grade magnetic drop protection paired with a genuine 15W Qi2 fast wireless charger.",
+        "badgeText": "WEEKLY OFFER · 14% OFF",
+        "featuredProductId": "prod-iphone15-magsafe-kit",
+        "productImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+        "previousPrice": 5600,
+        "discountedPrice": 4800,
+        "ctaText": "Shop Phone Kits",
+        "ctaLink": "/category/smartphones-accessories",
+        "desktopImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+        "mobileImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+        "videoUrl": "",
+        "overlayOpacity": 0.52,
+        "startDate": "2026-01-01T00:00:00.000Z",
+        "endDate": "2027-12-31T23:59:59.000Z",
+        "active": true,
+        "sortOrder": 3
+      },
+      {
+        "id": "hero-4",
+        "campaignType": "New Arrivals",
+        "title": "Chronos Titanium AMOLED Smartwatch (GPS + Calls)",
+        "subtitle": "Sapphire-glass 1.43-inch AMOLED display with dual-band GPS, Bluetooth calls, and 14-day battery.",
+        "badgeText": "SAVE KES 2,600",
+        "featuredProductId": "prod-titanium-amoled-watch",
+        "productImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+        "previousPrice": 18500,
+        "discountedPrice": 15900,
+        "ctaText": "Shop Smartwatches",
+        "ctaLink": "/category/smart-gadgets-wearables",
+        "desktopImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+        "mobileImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+        "videoUrl": "",
+        "overlayOpacity": 0.55,
+        "startDate": "2026-01-01T00:00:00.000Z",
+        "endDate": "2027-12-31T23:59:59.000Z",
+        "active": true,
+        "sortOrder": 4
+      },
+      {
+        "id": "hero-5",
+        "campaignType": "Flash Sales",
+        "title": "Apex 75% Hot-Swap Mechanical Keyboard & Controller",
+        "subtitle": "Pro-grade gasket mechanical keyboard & low-latency wireless controller bundle stocked in Nairobi.",
+        "badgeText": "FLASH SALE · KES 1,500 OFF",
+        "featuredProductId": "prod-pro-mechanical-gaming-kit",
+        "productImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+        "previousPrice": 15000,
+        "discountedPrice": 13500,
+        "ctaText": "Grab Flash Deal",
+        "ctaLink": "/special-offers",
+        "desktopImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+        "mobileImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+        "videoUrl": "",
+        "overlayOpacity": 0.55,
+        "startDate": "2026-01-01T00:00:00.000Z",
+        "endDate": "2027-12-31T23:59:59.000Z",
+        "active": true,
+        "sortOrder": 5
+      }
+    ],
+    "aboutHeadline": "Built in Nairobi to Power Every Kenyan Workspace, Commute, and Creator Setup",
+    "aboutBody": "Plug Me Accessories is a Nairobi-based electronics and smart gadgets retailer dedicated to authentic hardware, transparent KES pricing, verified warranties, and same-day dispatch across Kenya with future expansion across East Africa.",
+    "faqs": [
+      {
+        "question": "How fast is delivery within Nairobi and across Kenya?",
+        "answer": "Orders confirmed before 4:00 PM EAT within Nairobi CBD and surrounding estates qualify for same-day rider dispatch. Kiambu, Machakos, Kajiado, and upcountry towns arrive within 1–2 business days via trusted parcel partners."
+      },
+      {
+        "question": "How do M-Pesa STK Push payments work at checkout?",
+        "answer": "Enter your Safaricom M-Pesa phone number at checkout and approve the STK Push prompt on your handset. Your order status updates automatically once Safaricom Daraja confirms the transaction."
+      },
+      {
+        "question": "Do Plug Me Accessories products include a warranty?",
+        "answer": "Yes. Every genuine accessory, audio device, and wearable carries a 12 to 24-month official warranty covering manufacturing defects."
+      },
+      {
+        "question": "Can I order directly on WhatsApp or visit for wholesale inquiries?",
+        "answer": "Every product page includes a one-tap Order via WhatsApp action that pre-fills the SKU, quantity, selected variation, and KES total for fast support."
+      }
+    ],
+    "deliveryPolicyText": "Nairobi CBD and metropolitan estates are dispatched same-day by dedicated riders. Upcountry deliveries across all 47 counties are shipped via insured courier partners. Returns of unopened or defective items are accepted within 7 days of delivery with the original packaging and order number.",
+    "privacyPolicyText": "Plug Me Accessories collects only the customer details required to fulfill orders, verify M-Pesa transactions, and coordinate delivery across Kenya. Customer phone numbers, addresses, and payment records are strictly protected and never sold to third parties.",
+    "termsText": "All prices are listed in Kenyan Shillings (KES). Inventory is reserved upon order confirmation. M-Pesa and card payments are verified via official payment callbacks before orders are marked as confirmed.",
+    "contactPhone": "+254797745447",
+    "whatsappNumber": "254797745447",
+    "contactEmail": "",
+    "locationAddress": "Nairobi, Kenya",
+    "supportHours": "Monday – Saturday, 8:30 AM – 7:00 PM EAT",
+    "socialLinks": {
+      "instagram": "",
+      "facebook": "",
+      "tiktok": "",
+      "x": ""
+    },
+    "paymentOptionsEnabled": {
+      "mpesaStk": true,
+      "mpesaPaybill": true,
+      "mpesaTill": true,
+      "card": true,
+      "cashOnDelivery": true,
+      "manualVerification": false
+    },
+    "mpesaPaybillNumber": "",
+    "mpesaTillNumber": "",
+    "theme": {
+      "primaryColor": "#16A629",
+      "secondaryColor": "#075C2A",
+      "accentColor": "#D4AF37",
+      "backgroundColor": "#F5F7F5",
+      "textColor": "#1F2923",
+      "displayFont": "Outfit",
+      "bodyFont": "Plus Jakarta Sans",
+      "buttonRadius": "rounded-lg",
+      "productColumns": 4,
+      "categoryLayout": "grid",
+      "headerStyle": "forest",
+      "footerStyle": "forest"
+    },
+    "featuredBrands": [
+      "Anker",
+      "Ugreen",
+      "SoundCore",
+      "Baseus",
+      "Keychron",
+      "Satechi",
+      "TP-Link",
+      "Amazfit"
+    ],
+    "sectionsVisibility": {
+      "showCategoryGrid": true,
+      "showTrending": true,
+      "showNewArrivals": true,
+      "showBestSellers": true,
+      "showFeaturedBrands": true,
+      "showRecommended": true,
+      "showSpecialOffers": true,
+      "showTestimonials": true,
+      "showBlog": true,
+      "showNewsletter": true
+    },
+    "updatedAt": "2026-12-17T13:56:56.675Z",
+    "desktopLogoUrl": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797514470006_62bb3b.png",
+    "mobileLogoUrl": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797514470007_51fda0.png"
+  },
+  "websiteDraft": {
+    "storeName": "PLUG ME ACCESSORIES",
+    "slogan": "POWER YOUR EVERYDAY.",
+    "logoText": "PLUG ME ACCESSORIES",
+    "announcementMessages": [
+      "Welcome to Plug Me Accessories",
+      "Discover the latest gadgets",
+      "Convenient shopping across Kenya",
+      "Secure payment and reliable delivery"
+    ],
+    "heroBanners": [
+      {
+        "id": "hero-1",
+        "campaignType": "Daily Deals",
+        "title": "VoltMax 20,000mAh 65W PD Power Bank & GaN Bundle",
+        "subtitle": "Laptop-grade USB-C Power Delivery backup with 65W UK GaN fast wall plug and 100W braided cable.",
+        "badgeText": "SAVE 14% · DAILY DEAL",
+        "featuredProductId": "prod-gan-65w-powerpack",
+        "productImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+        "previousPrice": 9500,
+        "discountedPrice": 8200,
+        "ctaText": "Shop Now",
+        "ctaLink": "/product/voltmax-20000mah-65w-pd-power-bank-gan-bundle",
+        "desktopImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+        "mobileImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+        "videoUrl": "",
+        "overlayOpacity": 0.52,
+        "startDate": "2026-01-01T00:00:00.000Z",
+        "endDate": "2027-12-31T23:59:59.000Z",
+        "active": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "hero-2",
+        "campaignType": "Best Sellers",
+        "title": "SoundCore Liberty Pro ANC Wireless Earbuds",
+        "subtitle": "Adaptive 48dB active noise cancellation, LDAC studio sound, and 40-hour total battery endurance.",
+        "badgeText": "15% OFF · BEST SELLER",
+        "featuredProductId": "prod-soundcore-anc-earbuds",
+        "productImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+        "previousPrice": 11200,
+        "discountedPrice": 9500,
+        "ctaText": "Shop Audio Deal",
+        "ctaLink": "/product/soundcore-liberty-pro-anc-wireless-earbuds",
+        "desktopImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+        "mobileImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+        "videoUrl": "",
+        "overlayOpacity": 0.55,
+        "startDate": "2026-01-01T00:00:00.000Z",
+        "endDate": "2027-12-31T23:59:59.000Z",
+        "active": true,
+        "sortOrder": 2
+      },
+      {
+        "id": "hero-3",
+        "campaignType": "Weekly Offers",
+        "title": "MagArmor Magnetic Case & 15W Qi2 Charger Kit",
+        "subtitle": "Military-grade magnetic drop protection paired with a genuine 15W Qi2 fast wireless charger.",
+        "badgeText": "WEEKLY OFFER · 14% OFF",
+        "featuredProductId": "prod-iphone15-magsafe-kit",
+        "productImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+        "previousPrice": 5600,
+        "discountedPrice": 4800,
+        "ctaText": "Shop Phone Kits",
+        "ctaLink": "/category/smartphones-accessories",
+        "desktopImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+        "mobileImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+        "videoUrl": "",
+        "overlayOpacity": 0.52,
+        "startDate": "2026-01-01T00:00:00.000Z",
+        "endDate": "2027-12-31T23:59:59.000Z",
+        "active": true,
+        "sortOrder": 3
+      },
+      {
+        "id": "hero-4",
+        "campaignType": "New Arrivals",
+        "title": "Chronos Titanium AMOLED Smartwatch (GPS + Calls)",
+        "subtitle": "Sapphire-glass 1.43-inch AMOLED display with dual-band GPS, Bluetooth calls, and 14-day battery.",
+        "badgeText": "SAVE KES 2,600",
+        "featuredProductId": "prod-titanium-amoled-watch",
+        "productImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+        "previousPrice": 18500,
+        "discountedPrice": 15900,
+        "ctaText": "Shop Smartwatches",
+        "ctaLink": "/category/smart-gadgets-wearables",
+        "desktopImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+        "mobileImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+        "videoUrl": "",
+        "overlayOpacity": 0.55,
+        "startDate": "2026-01-01T00:00:00.000Z",
+        "endDate": "2027-12-31T23:59:59.000Z",
+        "active": true,
+        "sortOrder": 4
+      },
+      {
+        "id": "hero-5",
+        "campaignType": "Flash Sales",
+        "title": "Apex 75% Hot-Swap Mechanical Keyboard & Controller",
+        "subtitle": "Pro-grade gasket mechanical keyboard & low-latency wireless controller bundle stocked in Nairobi.",
+        "badgeText": "FLASH SALE · KES 1,500 OFF",
+        "featuredProductId": "prod-pro-mechanical-gaming-kit",
+        "productImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+        "previousPrice": 15000,
+        "discountedPrice": 13500,
+        "ctaText": "Grab Flash Deal",
+        "ctaLink": "/special-offers",
+        "desktopImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+        "mobileImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+        "videoUrl": "",
+        "overlayOpacity": 0.55,
+        "startDate": "2026-01-01T00:00:00.000Z",
+        "endDate": "2027-12-31T23:59:59.000Z",
+        "active": true,
+        "sortOrder": 5
+      }
+    ],
+    "aboutHeadline": "Built in Nairobi to Power Every Kenyan Workspace, Commute, and Creator Setup",
+    "aboutBody": "Plug Me Accessories is a Nairobi-based electronics and smart gadgets retailer dedicated to authentic hardware, transparent KES pricing, verified warranties, and same-day dispatch across Kenya with future expansion across East Africa.",
+    "faqs": [
+      {
+        "question": "How fast is delivery within Nairobi and across Kenya?",
+        "answer": "Orders confirmed before 4:00 PM EAT within Nairobi CBD and surrounding estates qualify for same-day rider dispatch. Kiambu, Machakos, Kajiado, and upcountry towns arrive within 1–2 business days via trusted parcel partners."
+      },
+      {
+        "question": "How do M-Pesa STK Push payments work at checkout?",
+        "answer": "Enter your Safaricom M-Pesa phone number at checkout and approve the STK Push prompt on your handset. Your order status updates automatically once Safaricom Daraja confirms the transaction."
+      },
+      {
+        "question": "Do Plug Me Accessories products include a warranty?",
+        "answer": "Yes. Every genuine accessory, audio device, and wearable carries a 12 to 24-month official warranty covering manufacturing defects."
+      },
+      {
+        "question": "Can I order directly on WhatsApp or visit for wholesale inquiries?",
+        "answer": "Every product page includes a one-tap Order via WhatsApp action that pre-fills the SKU, quantity, selected variation, and KES total for fast support."
+      }
+    ],
+    "deliveryPolicyText": "Nairobi CBD and metropolitan estates are dispatched same-day by dedicated riders. Upcountry deliveries across all 47 counties are shipped via insured courier partners. Returns of unopened or defective items are accepted within 7 days of delivery with the original packaging and order number.",
+    "privacyPolicyText": "Plug Me Accessories collects only the customer details required to fulfill orders, verify M-Pesa transactions, and coordinate delivery across Kenya. Customer phone numbers, addresses, and payment records are strictly protected and never sold to third parties.",
+    "termsText": "All prices are listed in Kenyan Shillings (KES). Inventory is reserved upon order confirmation. M-Pesa and card payments are verified via official payment callbacks before orders are marked as confirmed.",
+    "contactPhone": "+254797745447",
+    "whatsappNumber": "254797745447",
+    "contactEmail": "",
+    "locationAddress": "Nairobi, Kenya",
+    "supportHours": "Monday – Saturday, 8:30 AM – 7:00 PM EAT",
+    "socialLinks": {
+      "instagram": "",
+      "facebook": "",
+      "tiktok": "",
+      "x": ""
+    },
+    "paymentOptionsEnabled": {
+      "mpesaStk": true,
+      "mpesaPaybill": true,
+      "mpesaTill": true,
+      "card": true,
+      "cashOnDelivery": true,
+      "manualVerification": false
+    },
+    "mpesaPaybillNumber": "",
+    "mpesaTillNumber": "",
+    "theme": {
+      "primaryColor": "#16A629",
+      "secondaryColor": "#075C2A",
+      "accentColor": "#D4AF37",
+      "backgroundColor": "#F5F7F5",
+      "textColor": "#1F2923",
+      "displayFont": "Outfit",
+      "bodyFont": "Plus Jakarta Sans",
+      "buttonRadius": "rounded-lg",
+      "productColumns": 4,
+      "categoryLayout": "grid",
+      "headerStyle": "forest",
+      "footerStyle": "forest"
+    },
+    "featuredBrands": [
+      "Anker",
+      "Ugreen",
+      "SoundCore",
+      "Baseus",
+      "Keychron",
+      "Satechi",
+      "TP-Link",
+      "Amazfit"
+    ],
+    "sectionsVisibility": {
+      "showCategoryGrid": true,
+      "showTrending": true,
+      "showNewArrivals": true,
+      "showBestSellers": true,
+      "showFeaturedBrands": true,
+      "showRecommended": true,
+      "showSpecialOffers": true,
+      "showTestimonials": true,
+      "showBlog": true,
+      "showNewsletter": true
+    },
+    "updatedAt": "2026-12-17T13:56:56.360Z",
+    "desktopLogoUrl": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797514470006_62bb3b.png",
+    "mobileLogoUrl": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797514470007_51fda0.png"
+  },
+  "websiteVersions": [
+    {
+      "id": "ver-5fea7c71-9186-44b8-a76f-c38e52abd941",
+      "savedAt": "2026-12-17T13:56:56.674Z",
+      "actor": "Ben",
+      "content": {
+        "storeName": "PLUG ME ACCESSORIES",
+        "slogan": "POWER YOUR EVERYDAY.",
+        "logoText": "PLUG ME ACCESSORIES",
+        "announcementMessages": [
+          "Welcome to Plug Me Accessories",
+          "Discover the latest gadgets",
+          "Convenient shopping across Kenya",
+          "Secure payment and reliable delivery"
+        ],
+        "heroBanners": [
+          {
+            "id": "hero-1",
+            "campaignType": "Daily Deals",
+            "title": "VoltMax 20,000mAh 65W PD Power Bank & GaN Bundle",
+            "subtitle": "Laptop-grade USB-C Power Delivery backup with 65W UK GaN fast wall plug and 100W braided cable.",
+            "badgeText": "SAVE 14% · DAILY DEAL",
+            "featuredProductId": "prod-gan-65w-powerpack",
+            "productImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "previousPrice": 9500,
+            "discountedPrice": 8200,
+            "ctaText": "Shop Now",
+            "ctaLink": "/product/voltmax-20000mah-65w-pd-power-bank-gan-bundle",
+            "desktopImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "mobileImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 1
+          },
+          {
+            "id": "hero-2",
+            "campaignType": "Best Sellers",
+            "title": "SoundCore Liberty Pro ANC Wireless Earbuds",
+            "subtitle": "Adaptive 48dB active noise cancellation, LDAC studio sound, and 40-hour total battery endurance.",
+            "badgeText": "15% OFF · BEST SELLER",
+            "featuredProductId": "prod-soundcore-anc-earbuds",
+            "productImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "previousPrice": 11200,
+            "discountedPrice": 9500,
+            "ctaText": "Shop Audio Deal",
+            "ctaLink": "/product/soundcore-liberty-pro-anc-wireless-earbuds",
+            "desktopImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "mobileImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 2
+          },
+          {
+            "id": "hero-3",
+            "campaignType": "Weekly Offers",
+            "title": "MagArmor Magnetic Case & 15W Qi2 Charger Kit",
+            "subtitle": "Military-grade magnetic drop protection paired with a genuine 15W Qi2 fast wireless charger.",
+            "badgeText": "WEEKLY OFFER · 14% OFF",
+            "featuredProductId": "prod-iphone15-magsafe-kit",
+            "productImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "previousPrice": 5600,
+            "discountedPrice": 4800,
+            "ctaText": "Shop Phone Kits",
+            "ctaLink": "/category/smartphones-accessories",
+            "desktopImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "mobileImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 3
+          },
+          {
+            "id": "hero-4",
+            "campaignType": "New Arrivals",
+            "title": "Chronos Titanium AMOLED Smartwatch (GPS + Calls)",
+            "subtitle": "Sapphire-glass 1.43-inch AMOLED display with dual-band GPS, Bluetooth calls, and 14-day battery.",
+            "badgeText": "SAVE KES 2,600",
+            "featuredProductId": "prod-titanium-amoled-watch",
+            "productImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "previousPrice": 18500,
+            "discountedPrice": 15900,
+            "ctaText": "Shop Smartwatches",
+            "ctaLink": "/category/smart-gadgets-wearables",
+            "desktopImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "mobileImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 4
+          },
+          {
+            "id": "hero-5",
+            "campaignType": "Flash Sales",
+            "title": "Apex 75% Hot-Swap Mechanical Keyboard & Controller",
+            "subtitle": "Pro-grade gasket mechanical keyboard & low-latency wireless controller bundle stocked in Nairobi.",
+            "badgeText": "FLASH SALE · KES 1,500 OFF",
+            "featuredProductId": "prod-pro-mechanical-gaming-kit",
+            "productImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "previousPrice": 15000,
+            "discountedPrice": 13500,
+            "ctaText": "Grab Flash Deal",
+            "ctaLink": "/special-offers",
+            "desktopImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "mobileImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 5
+          }
+        ],
+        "aboutHeadline": "Built in Nairobi to Power Every Kenyan Workspace, Commute, and Creator Setup",
+        "aboutBody": "Plug Me Accessories is a Nairobi-based electronics and smart gadgets retailer dedicated to authentic hardware, transparent KES pricing, verified warranties, and same-day dispatch across Kenya with future expansion across East Africa.",
+        "faqs": [
+          {
+            "question": "How fast is delivery within Nairobi and across Kenya?",
+            "answer": "Orders confirmed before 4:00 PM EAT within Nairobi CBD and surrounding estates qualify for same-day rider dispatch. Kiambu, Machakos, Kajiado, and upcountry towns arrive within 1–2 business days via trusted parcel partners."
+          },
+          {
+            "question": "How do M-Pesa STK Push payments work at checkout?",
+            "answer": "Enter your Safaricom M-Pesa phone number at checkout and approve the STK Push prompt on your handset. Your order status updates automatically once Safaricom Daraja confirms the transaction."
+          },
+          {
+            "question": "Do Plug Me Accessories products include a warranty?",
+            "answer": "Yes. Every genuine accessory, audio device, and wearable carries a 12 to 24-month official warranty covering manufacturing defects."
+          },
+          {
+            "question": "Can I order directly on WhatsApp or visit for wholesale inquiries?",
+            "answer": "Every product page includes a one-tap Order via WhatsApp action that pre-fills the SKU, quantity, selected variation, and KES total for fast support."
+          }
+        ],
+        "deliveryPolicyText": "Nairobi CBD and metropolitan estates are dispatched same-day by dedicated riders. Upcountry deliveries across all 47 counties are shipped via insured courier partners. Returns of unopened or defective items are accepted within 7 days of delivery with the original packaging and order number.",
+        "privacyPolicyText": "Plug Me Accessories collects only the customer details required to fulfill orders, verify M-Pesa transactions, and coordinate delivery across Kenya. Customer phone numbers, addresses, and payment records are strictly protected and never sold to third parties.",
+        "termsText": "All prices are listed in Kenyan Shillings (KES). Inventory is reserved upon order confirmation. M-Pesa and card payments are verified via official payment callbacks before orders are marked as confirmed.",
+        "contactPhone": "+254797745447",
+        "whatsappNumber": "254797745447",
+        "contactEmail": "",
+        "locationAddress": "Nairobi, Kenya",
+        "supportHours": "Monday – Saturday, 8:30 AM – 7:00 PM EAT",
+        "socialLinks": {
+          "instagram": "",
+          "facebook": "",
+          "tiktok": "",
+          "x": ""
+        },
+        "paymentOptionsEnabled": {
+          "mpesaStk": true,
+          "mpesaPaybill": true,
+          "mpesaTill": true,
+          "card": true,
+          "cashOnDelivery": true,
+          "manualVerification": false
+        },
+        "mpesaPaybillNumber": "",
+        "mpesaTillNumber": "",
+        "theme": {
+          "primaryColor": "#16A629",
+          "secondaryColor": "#075C2A",
+          "accentColor": "#D4AF37",
+          "backgroundColor": "#F5F7F5",
+          "textColor": "#1F2923",
+          "displayFont": "Outfit",
+          "bodyFont": "Plus Jakarta Sans",
+          "buttonRadius": "rounded-lg",
+          "productColumns": 4,
+          "categoryLayout": "grid",
+          "headerStyle": "forest",
+          "footerStyle": "forest"
+        },
+        "featuredBrands": [
+          "Anker",
+          "Ugreen",
+          "SoundCore",
+          "Baseus",
+          "Keychron",
+          "Satechi",
+          "TP-Link",
+          "Amazfit"
+        ],
+        "sectionsVisibility": {
+          "showCategoryGrid": true,
+          "showTrending": true,
+          "showNewArrivals": true,
+          "showBestSellers": true,
+          "showFeaturedBrands": true,
+          "showRecommended": true,
+          "showSpecialOffers": true,
+          "showTestimonials": true,
+          "showBlog": true,
+          "showNewsletter": true
+        },
+        "updatedAt": "2026-12-17T13:52:13.503Z",
+        "desktopLogoUrl": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797514470006_62bb3b.png",
+        "mobileLogoUrl": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797514470007_51fda0.png"
+      }
+    },
+    {
+      "id": "ver-dc3ca9a2-6ac8-4c33-bb0d-b35b0ec110a2",
+      "savedAt": "2026-12-17T13:34:54.156Z",
+      "actor": "Ben",
+      "content": {
+        "storeName": "PLUG ME ACCESSORIES",
+        "slogan": "POWER YOUR EVERYDAY.",
+        "logoText": "PLUG ME ACCESSORIES",
+        "announcementMessages": [
+          "Welcome to Plug Me Accessories",
+          "Discover the latest gadgets",
+          "Convenient shopping across Kenya",
+          "Secure payment and reliable delivery"
+        ],
+        "heroBanners": [
+          {
+            "id": "hero-1",
+            "campaignType": "Daily Deals",
+            "title": "VoltMax 20,000mAh 65W PD Power Bank & GaN Bundle",
+            "subtitle": "Laptop-grade USB-C Power Delivery backup with 65W UK GaN fast wall plug and 100W braided cable.",
+            "badgeText": "SAVE 14% · DAILY DEAL",
+            "featuredProductId": "prod-gan-65w-powerpack",
+            "productImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "previousPrice": 9500,
+            "discountedPrice": 8200,
+            "ctaText": "Shop Now",
+            "ctaLink": "/product/voltmax-20000mah-65w-pd-power-bank-gan-bundle",
+            "desktopImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "mobileImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 1
+          },
+          {
+            "id": "hero-2",
+            "campaignType": "Best Sellers",
+            "title": "SoundCore Liberty Pro ANC Wireless Earbuds",
+            "subtitle": "Adaptive 48dB active noise cancellation, LDAC studio sound, and 40-hour total battery endurance.",
+            "badgeText": "15% OFF · BEST SELLER",
+            "featuredProductId": "prod-soundcore-anc-earbuds",
+            "productImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "previousPrice": 11200,
+            "discountedPrice": 9500,
+            "ctaText": "Shop Audio Deal",
+            "ctaLink": "/product/soundcore-liberty-pro-anc-wireless-earbuds",
+            "desktopImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "mobileImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 2
+          },
+          {
+            "id": "hero-3",
+            "campaignType": "Weekly Offers",
+            "title": "MagArmor Magnetic Case & 15W Qi2 Charger Kit",
+            "subtitle": "Military-grade magnetic drop protection paired with a genuine 15W Qi2 fast wireless charger.",
+            "badgeText": "WEEKLY OFFER · 14% OFF",
+            "featuredProductId": "prod-iphone15-magsafe-kit",
+            "productImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "previousPrice": 5600,
+            "discountedPrice": 4800,
+            "ctaText": "Shop Phone Kits",
+            "ctaLink": "/category/smartphones-accessories",
+            "desktopImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "mobileImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 3
+          },
+          {
+            "id": "hero-4",
+            "campaignType": "New Arrivals",
+            "title": "Chronos Titanium AMOLED Smartwatch (GPS + Calls)",
+            "subtitle": "Sapphire-glass 1.43-inch AMOLED display with dual-band GPS, Bluetooth calls, and 14-day battery.",
+            "badgeText": "SAVE KES 2,600",
+            "featuredProductId": "prod-titanium-amoled-watch",
+            "productImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "previousPrice": 18500,
+            "discountedPrice": 15900,
+            "ctaText": "Shop Smartwatches",
+            "ctaLink": "/category/smart-gadgets-wearables",
+            "desktopImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "mobileImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 4
+          },
+          {
+            "id": "hero-5",
+            "campaignType": "Flash Sales",
+            "title": "Apex 75% Hot-Swap Mechanical Keyboard & Controller",
+            "subtitle": "Pro-grade gasket mechanical keyboard & low-latency wireless controller bundle stocked in Nairobi.",
+            "badgeText": "FLASH SALE · KES 1,500 OFF",
+            "featuredProductId": "prod-pro-mechanical-gaming-kit",
+            "productImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "previousPrice": 15000,
+            "discountedPrice": 13500,
+            "ctaText": "Grab Flash Deal",
+            "ctaLink": "/special-offers",
+            "desktopImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "mobileImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 5
+          }
+        ],
+        "aboutHeadline": "Built in Nairobi to Power Every Kenyan Workspace, Commute, and Creator Setup",
+        "aboutBody": "Plug Me Accessories is a Nairobi-based electronics and smart gadgets retailer dedicated to authentic hardware, transparent KES pricing, verified warranties, and same-day dispatch across Kenya with future expansion across East Africa.",
+        "faqs": [
+          {
+            "question": "How fast is delivery within Nairobi and across Kenya?",
+            "answer": "Orders confirmed before 4:00 PM EAT within Nairobi CBD and surrounding estates qualify for same-day rider dispatch. Kiambu, Machakos, Kajiado, and upcountry towns arrive within 1–2 business days via trusted parcel partners."
+          },
+          {
+            "question": "How do M-Pesa STK Push payments work at checkout?",
+            "answer": "Enter your Safaricom M-Pesa phone number at checkout and approve the STK Push prompt on your handset. Your order status updates automatically once Safaricom Daraja confirms the transaction."
+          },
+          {
+            "question": "Do Plug Me Accessories products include a warranty?",
+            "answer": "Yes. Every genuine accessory, audio device, and wearable carries a 12 to 24-month official warranty covering manufacturing defects."
+          },
+          {
+            "question": "Can I order directly on WhatsApp or visit for wholesale inquiries?",
+            "answer": "Every product page includes a one-tap Order via WhatsApp action that pre-fills the SKU, quantity, selected variation, and KES total for fast support."
+          }
+        ],
+        "deliveryPolicyText": "Nairobi CBD and metropolitan estates are dispatched same-day by dedicated riders. Upcountry deliveries across all 47 counties are shipped via insured courier partners. Returns of unopened or defective items are accepted within 7 days of delivery with the original packaging and order number.",
+        "privacyPolicyText": "Plug Me Accessories collects only the customer details required to fulfill orders, verify M-Pesa transactions, and coordinate delivery across Kenya. Customer phone numbers, addresses, and payment records are strictly protected and never sold to third parties.",
+        "termsText": "All prices are listed in Kenyan Shillings (KES). Inventory is reserved upon order confirmation. M-Pesa and card payments are verified via official payment callbacks before orders are marked as confirmed.",
+        "contactPhone": "+254797745447",
+        "whatsappNumber": "254797745447",
+        "contactEmail": "",
+        "locationAddress": "Nairobi, Kenya",
+        "supportHours": "Monday – Saturday, 8:30 AM – 7:00 PM EAT",
+        "socialLinks": {
+          "instagram": "",
+          "facebook": "",
+          "tiktok": "",
+          "x": ""
+        },
+        "paymentOptionsEnabled": {
+          "mpesaStk": true,
+          "mpesaPaybill": true,
+          "mpesaTill": true,
+          "card": true,
+          "cashOnDelivery": true,
+          "manualVerification": false
+        },
+        "mpesaPaybillNumber": "",
+        "mpesaTillNumber": "",
+        "theme": {
+          "primaryColor": "#16A629",
+          "secondaryColor": "#075C2A",
+          "accentColor": "#D4AF37",
+          "backgroundColor": "#F5F7F5",
+          "textColor": "#1F2923",
+          "displayFont": "Outfit",
+          "bodyFont": "Plus Jakarta Sans",
+          "buttonRadius": "rounded-lg",
+          "productColumns": 4,
+          "categoryLayout": "grid",
+          "headerStyle": "forest",
+          "footerStyle": "forest"
+        },
+        "featuredBrands": [
+          "Anker",
+          "Ugreen",
+          "SoundCore",
+          "Baseus",
+          "Keychron",
+          "Satechi",
+          "TP-Link",
+          "Amazfit"
+        ],
+        "sectionsVisibility": {
+          "showCategoryGrid": true,
+          "showTrending": true,
+          "showNewArrivals": true,
+          "showBestSellers": true,
+          "showFeaturedBrands": true,
+          "showRecommended": true,
+          "showSpecialOffers": true,
+          "showTestimonials": true,
+          "showBlog": true,
+          "showNewsletter": true
+        },
+        "updatedAt": "2026-12-17T13:34:46.060Z"
+      }
+    },
+    {
+      "id": "ver-9a343a16-50e6-4d7e-bfd1-ab1b5ab876e1",
+      "savedAt": "2026-12-17T13:34:46.060Z",
+      "actor": "Ben",
+      "content": {
+        "storeName": "PLUG ME ACCESSORIES",
+        "slogan": "POWER YOUR EVERYDAY.",
+        "logoText": "PLUG ME ACCESSORIES",
+        "announcementMessages": [
+          "Welcome to Plug Me Accessories",
+          "Discover the latest gadgets",
+          "Convenient shopping across Kenya",
+          "Secure payment and reliable delivery"
+        ],
+        "heroBanners": [
+          {
+            "id": "hero-1",
+            "campaignType": "Daily Deals",
+            "title": "VoltMax 20,000mAh 65W PD Power Bank & GaN Bundle",
+            "subtitle": "Laptop-grade USB-C Power Delivery backup with 65W UK GaN fast wall plug and 100W braided cable.",
+            "badgeText": "SAVE 14% · DAILY DEAL",
+            "featuredProductId": "prod-gan-65w-powerpack",
+            "productImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "previousPrice": 9500,
+            "discountedPrice": 8200,
+            "ctaText": "Shop Now",
+            "ctaLink": "/product/voltmax-20000mah-65w-pd-power-bank-gan-bundle",
+            "desktopImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "mobileImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 1
+          },
+          {
+            "id": "hero-2",
+            "campaignType": "Best Sellers",
+            "title": "SoundCore Liberty Pro ANC Wireless Earbuds",
+            "subtitle": "Adaptive 48dB active noise cancellation, LDAC studio sound, and 40-hour total battery endurance.",
+            "badgeText": "15% OFF · BEST SELLER",
+            "featuredProductId": "prod-soundcore-anc-earbuds",
+            "productImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "previousPrice": 11200,
+            "discountedPrice": 9500,
+            "ctaText": "Shop Audio Deal",
+            "ctaLink": "/product/soundcore-liberty-pro-anc-wireless-earbuds",
+            "desktopImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "mobileImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 2
+          },
+          {
+            "id": "hero-3",
+            "campaignType": "Weekly Offers",
+            "title": "MagArmor Magnetic Case & 15W Qi2 Charger Kit",
+            "subtitle": "Military-grade magnetic drop protection paired with a genuine 15W Qi2 fast wireless charger.",
+            "badgeText": "WEEKLY OFFER · 14% OFF",
+            "featuredProductId": "prod-iphone15-magsafe-kit",
+            "productImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "previousPrice": 5600,
+            "discountedPrice": 4800,
+            "ctaText": "Shop Phone Kits",
+            "ctaLink": "/category/smartphones-accessories",
+            "desktopImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "mobileImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 3
+          },
+          {
+            "id": "hero-4",
+            "campaignType": "New Arrivals",
+            "title": "Chronos Titanium AMOLED Smartwatch (GPS + Calls)",
+            "subtitle": "Sapphire-glass 1.43-inch AMOLED display with dual-band GPS, Bluetooth calls, and 14-day battery.",
+            "badgeText": "SAVE KES 2,600",
+            "featuredProductId": "prod-titanium-amoled-watch",
+            "productImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "previousPrice": 18500,
+            "discountedPrice": 15900,
+            "ctaText": "Shop Smartwatches",
+            "ctaLink": "/category/smart-gadgets-wearables",
+            "desktopImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "mobileImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 4
+          },
+          {
+            "id": "hero-5",
+            "campaignType": "Flash Sales",
+            "title": "Apex 75% Hot-Swap Mechanical Keyboard & Controller",
+            "subtitle": "Pro-grade gasket mechanical keyboard & low-latency wireless controller bundle stocked in Nairobi.",
+            "badgeText": "FLASH SALE · KES 1,500 OFF",
+            "featuredProductId": "prod-pro-mechanical-gaming-kit",
+            "productImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "previousPrice": 15000,
+            "discountedPrice": 13500,
+            "ctaText": "Grab Flash Deal",
+            "ctaLink": "/special-offers",
+            "desktopImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "mobileImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 5
+          }
+        ],
+        "aboutHeadline": "Built in Nairobi to Power Every Kenyan Workspace, Commute, and Creator Setup",
+        "aboutBody": "Plug Me Accessories is a Nairobi-based electronics and smart gadgets retailer dedicated to authentic hardware, transparent KES pricing, verified warranties, and same-day dispatch across Kenya with future expansion across East Africa.",
+        "faqs": [
+          {
+            "question": "How fast is delivery within Nairobi and across Kenya?",
+            "answer": "Orders confirmed before 4:00 PM EAT within Nairobi CBD and surrounding estates qualify for same-day rider dispatch. Kiambu, Machakos, Kajiado, and upcountry towns arrive within 1–2 business days via trusted parcel partners."
+          },
+          {
+            "question": "How do M-Pesa STK Push payments work at checkout?",
+            "answer": "Enter your Safaricom M-Pesa phone number at checkout and approve the STK Push prompt on your handset. Your order status updates automatically once Safaricom Daraja confirms the transaction."
+          },
+          {
+            "question": "Do Plug Me Accessories products include a warranty?",
+            "answer": "Yes. Every genuine accessory, audio device, and wearable carries a 12 to 24-month official warranty covering manufacturing defects."
+          },
+          {
+            "question": "Can I order directly on WhatsApp or visit for wholesale inquiries?",
+            "answer": "Every product page includes a one-tap Order via WhatsApp action that pre-fills the SKU, quantity, selected variation, and KES total for fast support."
+          }
+        ],
+        "deliveryPolicyText": "Nairobi CBD and metropolitan estates are dispatched same-day by dedicated riders. Upcountry deliveries across all 47 counties are shipped via insured courier partners. Returns of unopened or defective items are accepted within 7 days of delivery with the original packaging and order number.",
+        "privacyPolicyText": "Plug Me Accessories collects only the customer details required to fulfill orders, verify M-Pesa transactions, and coordinate delivery across Kenya. Customer phone numbers, addresses, and payment records are strictly protected and never sold to third parties.",
+        "termsText": "All prices are listed in Kenyan Shillings (KES). Inventory is reserved upon order confirmation. M-Pesa and card payments are verified via official payment callbacks before orders are marked as confirmed.",
+        "contactPhone": "+254797745447",
+        "whatsappNumber": "254797745447",
+        "contactEmail": "",
+        "locationAddress": "Nairobi, Kenya",
+        "supportHours": "Monday – Saturday, 8:30 AM – 7:00 PM EAT",
+        "socialLinks": {
+          "instagram": "",
+          "facebook": "",
+          "tiktok": "",
+          "x": ""
+        },
+        "paymentOptionsEnabled": {
+          "mpesaStk": true,
+          "mpesaPaybill": true,
+          "mpesaTill": true,
+          "card": true,
+          "cashOnDelivery": true,
+          "manualVerification": false
+        },
+        "mpesaPaybillNumber": "",
+        "mpesaTillNumber": "",
+        "theme": {
+          "primaryColor": "#16A629",
+          "secondaryColor": "#075C2A",
+          "accentColor": "#D4AF37",
+          "backgroundColor": "#F5F7F5",
+          "textColor": "#1F2923",
+          "displayFont": "Outfit",
+          "bodyFont": "Plus Jakarta Sans",
+          "buttonRadius": "rounded-lg",
+          "productColumns": 4,
+          "categoryLayout": "grid",
+          "headerStyle": "forest",
+          "footerStyle": "forest"
+        },
+        "featuredBrands": [
+          "Anker",
+          "Ugreen",
+          "SoundCore",
+          "Baseus",
+          "Keychron",
+          "Satechi",
+          "TP-Link",
+          "Amazfit"
+        ],
+        "sectionsVisibility": {
+          "showCategoryGrid": true,
+          "showTrending": true,
+          "showNewArrivals": true,
+          "showBestSellers": true,
+          "showFeaturedBrands": true,
+          "showRecommended": true,
+          "showSpecialOffers": true,
+          "showTestimonials": true,
+          "showBlog": true,
+          "showNewsletter": true
+        },
+        "updatedAt": "2026-12-17T13:10:47.998Z"
+      }
+    },
+    {
+      "id": "ver-3d7b1645-2ead-4df6-880b-826d5ae2caed",
+      "savedAt": "2026-12-17T13:10:47.998Z",
+      "actor": "Ben",
+      "content": {
+        "storeName": "PLUG ME ACCESSORIES",
+        "slogan": "POWER YOUR EVERYDAY.",
+        "logoText": "PLUG ME ACCESSORIES",
+        "announcementMessages": [
+          "Welcome to Plug Me Accessories",
+          "Discover the latest gadgets",
+          "Convenient shopping across Kenya",
+          "Secure payment and reliable delivery"
+        ],
+        "heroBanners": [
+          {
+            "id": "hero-1",
+            "campaignType": "Daily Deals",
+            "title": "VoltMax 20,000mAh 65W PD Power Bank & GaN Bundle",
+            "subtitle": "Laptop-grade USB-C Power Delivery backup with 65W UK GaN fast wall plug and 100W braided cable.",
+            "badgeText": "SAVE 14% · DAILY DEAL",
+            "featuredProductId": "prod-gan-65w-powerpack",
+            "productImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "previousPrice": 9500,
+            "discountedPrice": 8200,
+            "ctaText": "Shop Now",
+            "ctaLink": "/product/voltmax-20000mah-65w-pd-power-bank-gan-bundle",
+            "desktopImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "mobileImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 1
+          },
+          {
+            "id": "hero-2",
+            "campaignType": "Best Sellers",
+            "title": "SoundCore Liberty Pro ANC Wireless Earbuds",
+            "subtitle": "Adaptive 48dB active noise cancellation, LDAC studio sound, and 40-hour total battery endurance.",
+            "badgeText": "15% OFF · BEST SELLER",
+            "featuredProductId": "prod-soundcore-anc-earbuds",
+            "productImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "previousPrice": 11200,
+            "discountedPrice": 9500,
+            "ctaText": "Shop Audio Deal",
+            "ctaLink": "/product/soundcore-liberty-pro-anc-wireless-earbuds",
+            "desktopImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "mobileImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 2
+          },
+          {
+            "id": "hero-3",
+            "campaignType": "Weekly Offers",
+            "title": "MagArmor Magnetic Case & 15W Qi2 Charger Kit",
+            "subtitle": "Military-grade magnetic drop protection paired with a genuine 15W Qi2 fast wireless charger.",
+            "badgeText": "WEEKLY OFFER · 14% OFF",
+            "featuredProductId": "prod-iphone15-magsafe-kit",
+            "productImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "previousPrice": 5600,
+            "discountedPrice": 4800,
+            "ctaText": "Shop Phone Kits",
+            "ctaLink": "/category/smartphones-accessories",
+            "desktopImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "mobileImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 3
+          },
+          {
+            "id": "hero-4",
+            "campaignType": "New Arrivals",
+            "title": "Chronos Titanium AMOLED Smartwatch (GPS + Calls)",
+            "subtitle": "Sapphire-glass 1.43-inch AMOLED display with dual-band GPS, Bluetooth calls, and 14-day battery.",
+            "badgeText": "SAVE KES 2,600",
+            "featuredProductId": "prod-titanium-amoled-watch",
+            "productImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "previousPrice": 18500,
+            "discountedPrice": 15900,
+            "ctaText": "Shop Smartwatches",
+            "ctaLink": "/category/smart-gadgets-wearables",
+            "desktopImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "mobileImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 4
+          },
+          {
+            "id": "hero-5",
+            "campaignType": "Flash Sales",
+            "title": "Apex 75% Hot-Swap Mechanical Keyboard & Controller",
+            "subtitle": "Pro-grade gasket mechanical keyboard & low-latency wireless controller bundle stocked in Nairobi.",
+            "badgeText": "FLASH SALE · KES 1,500 OFF",
+            "featuredProductId": "prod-pro-mechanical-gaming-kit",
+            "productImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "previousPrice": 15000,
+            "discountedPrice": 13500,
+            "ctaText": "Grab Flash Deal",
+            "ctaLink": "/special-offers",
+            "desktopImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "mobileImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 5
+          }
+        ],
+        "aboutHeadline": "Built in Nairobi to Power Every Kenyan Workspace, Commute, and Creator Setup",
+        "aboutBody": "Plug Me Accessories is a Nairobi-based electronics and smart gadgets retailer dedicated to authentic hardware, transparent KES pricing, verified warranties, and same-day dispatch across Kenya with future expansion across East Africa.",
+        "faqs": [
+          {
+            "question": "How fast is delivery within Nairobi and across Kenya?",
+            "answer": "Orders confirmed before 4:00 PM EAT within Nairobi CBD and surrounding estates qualify for same-day rider dispatch. Kiambu, Machakos, Kajiado, and upcountry towns arrive within 1–2 business days via trusted parcel partners."
+          },
+          {
+            "question": "How do M-Pesa STK Push payments work at checkout?",
+            "answer": "Enter your Safaricom M-Pesa phone number at checkout and approve the STK Push prompt on your handset. Your order status updates automatically once Safaricom Daraja confirms the transaction."
+          },
+          {
+            "question": "Do Plug Me Accessories products include a warranty?",
+            "answer": "Yes. Every genuine accessory, audio device, and wearable carries a 12 to 24-month official warranty covering manufacturing defects."
+          },
+          {
+            "question": "Can I order directly on WhatsApp or visit for wholesale inquiries?",
+            "answer": "Every product page includes a one-tap Order via WhatsApp action that pre-fills the SKU, quantity, selected variation, and KES total for fast support."
+          }
+        ],
+        "deliveryPolicyText": "Nairobi CBD and metropolitan estates are dispatched same-day by dedicated riders. Upcountry deliveries across all 47 counties are shipped via insured courier partners. Returns of unopened or defective items are accepted within 7 days of delivery with the original packaging and order number.",
+        "privacyPolicyText": "Plug Me Accessories collects only the customer details required to fulfill orders, verify M-Pesa transactions, and coordinate delivery across Kenya. Customer phone numbers, addresses, and payment records are strictly protected and never sold to third parties.",
+        "termsText": "All prices are listed in Kenyan Shillings (KES). Inventory is reserved upon order confirmation. M-Pesa and card payments are verified via official payment callbacks before orders are marked as confirmed.",
+        "contactPhone": "",
+        "whatsappNumber": "",
+        "contactEmail": "",
+        "locationAddress": "Nairobi, Kenya",
+        "supportHours": "Monday – Saturday, 8:30 AM – 7:00 PM EAT",
+        "socialLinks": {
+          "instagram": "",
+          "facebook": "",
+          "tiktok": "",
+          "x": ""
+        },
+        "paymentOptionsEnabled": {
+          "mpesaStk": true,
+          "mpesaPaybill": true,
+          "mpesaTill": true,
+          "card": true,
+          "cashOnDelivery": true,
+          "manualVerification": false
+        },
+        "mpesaPaybillNumber": "",
+        "mpesaTillNumber": "",
+        "theme": {
+          "primaryColor": "#16A629",
+          "secondaryColor": "#075C2A",
+          "accentColor": "#D4AF37",
+          "backgroundColor": "#F5F7F5",
+          "textColor": "#1F2923",
+          "displayFont": "Outfit",
+          "bodyFont": "Plus Jakarta Sans",
+          "buttonRadius": "rounded-lg",
+          "productColumns": 4,
+          "categoryLayout": "grid",
+          "headerStyle": "forest",
+          "footerStyle": "forest"
+        },
+        "featuredBrands": [
+          "Anker",
+          "Ugreen",
+          "SoundCore",
+          "Baseus",
+          "Keychron",
+          "Satechi",
+          "TP-Link",
+          "Amazfit"
+        ],
+        "sectionsVisibility": {
+          "showCategoryGrid": true,
+          "showTrending": true,
+          "showNewArrivals": true,
+          "showBestSellers": true,
+          "showFeaturedBrands": true,
+          "showRecommended": true,
+          "showSpecialOffers": true,
+          "showTestimonials": true,
+          "showBlog": true,
+          "showNewsletter": true
+        },
+        "updatedAt": "2026-12-17T13:02:12.915Z"
+      }
+    },
+    {
+      "id": "ver-03c2e5da-fcc1-41fe-9f4f-dd65d3aa7024",
+      "savedAt": "2026-12-17T13:02:12.915Z",
+      "actor": "Ben",
+      "content": {
+        "storeName": "PLUG ME ACCESSORIES",
+        "slogan": "POWER YOUR EVERYDAY.",
+        "logoText": "PLUG ME ACCESSORIES",
+        "announcementMessages": [
+          "Welcome to Plug Me Accessories",
+          "Discover the latest gadgets",
+          "Convenient shopping across Kenya",
+          "Secure payment and reliable delivery"
+        ],
+        "heroBanners": [
+          {
+            "id": "hero-1",
+            "campaignType": "Daily Deals",
+            "title": "VoltMax 20,000mAh 65W PD Power Bank & GaN Bundle",
+            "subtitle": "Laptop-grade USB-C Power Delivery backup with 65W UK GaN fast wall plug and 100W braided cable.",
+            "badgeText": "SAVE 14% · DAILY DEAL",
+            "featuredProductId": "prod-gan-65w-powerpack",
+            "productImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "previousPrice": 9500,
+            "discountedPrice": 8200,
+            "ctaText": "Shop Now",
+            "ctaLink": "/product/voltmax-20000mah-65w-pd-power-bank-gan-bundle",
+            "desktopImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "mobileImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 1
+          },
+          {
+            "id": "hero-2",
+            "campaignType": "Best Sellers",
+            "title": "SoundCore Liberty Pro ANC Wireless Earbuds",
+            "subtitle": "Adaptive 48dB active noise cancellation, LDAC studio sound, and 40-hour total battery endurance.",
+            "badgeText": "15% OFF · BEST SELLER",
+            "featuredProductId": "prod-soundcore-anc-earbuds",
+            "productImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "previousPrice": 11200,
+            "discountedPrice": 9500,
+            "ctaText": "Shop Audio Deal",
+            "ctaLink": "/product/soundcore-liberty-pro-anc-wireless-earbuds",
+            "desktopImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "mobileImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 2
+          },
+          {
+            "id": "hero-3",
+            "campaignType": "Weekly Offers",
+            "title": "MagArmor Magnetic Case & 15W Qi2 Charger Kit",
+            "subtitle": "Military-grade magnetic drop protection paired with a genuine 15W Qi2 fast wireless charger.",
+            "badgeText": "WEEKLY OFFER · 14% OFF",
+            "featuredProductId": "prod-iphone15-magsafe-kit",
+            "productImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "previousPrice": 5600,
+            "discountedPrice": 4800,
+            "ctaText": "Shop Phone Kits",
+            "ctaLink": "/category/smartphones-accessories",
+            "desktopImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "mobileImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 3
+          },
+          {
+            "id": "hero-4",
+            "campaignType": "New Arrivals",
+            "title": "Chronos Titanium AMOLED Smartwatch (GPS + Calls)",
+            "subtitle": "Sapphire-glass 1.43-inch AMOLED display with dual-band GPS, Bluetooth calls, and 14-day battery.",
+            "badgeText": "SAVE KES 2,600",
+            "featuredProductId": "prod-titanium-amoled-watch",
+            "productImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "previousPrice": 18500,
+            "discountedPrice": 15900,
+            "ctaText": "Shop Smartwatches",
+            "ctaLink": "/category/smart-gadgets-wearables",
+            "desktopImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "mobileImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 4
+          },
+          {
+            "id": "hero-5",
+            "campaignType": "Flash Sales",
+            "title": "Apex 75% Hot-Swap Mechanical Keyboard & Controller",
+            "subtitle": "Pro-grade gasket mechanical keyboard & low-latency wireless controller bundle stocked in Nairobi.",
+            "badgeText": "FLASH SALE · KES 1,500 OFF",
+            "featuredProductId": "prod-pro-mechanical-gaming-kit",
+            "productImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "previousPrice": 15000,
+            "discountedPrice": 13500,
+            "ctaText": "Grab Flash Deal",
+            "ctaLink": "/special-offers",
+            "desktopImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "mobileImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 5
+          }
+        ],
+        "aboutHeadline": "Built in Nairobi to Power Every Kenyan Workspace, Commute, and Creator Setup",
+        "aboutBody": "Plug Me Accessories is a Nairobi-based electronics and smart gadgets retailer dedicated to authentic hardware, transparent KES pricing, verified warranties, and same-day dispatch across Kenya with future expansion across East Africa.",
+        "faqs": [
+          {
+            "question": "How fast is delivery within Nairobi and across Kenya?",
+            "answer": "Orders confirmed before 4:00 PM EAT within Nairobi CBD and surrounding estates qualify for same-day rider dispatch. Kiambu, Machakos, Kajiado, and upcountry towns arrive within 1–2 business days via trusted parcel partners."
+          },
+          {
+            "question": "How do M-Pesa STK Push payments work at checkout?",
+            "answer": "Enter your Safaricom M-Pesa phone number at checkout and approve the STK Push prompt on your handset. Your order status updates automatically once Safaricom Daraja confirms the transaction."
+          },
+          {
+            "question": "Do Plug Me Accessories products include a warranty?",
+            "answer": "Yes. Every genuine accessory, audio device, and wearable carries a 12 to 24-month official warranty covering manufacturing defects."
+          },
+          {
+            "question": "Can I order directly on WhatsApp or visit for wholesale inquiries?",
+            "answer": "Every product page includes a one-tap Order via WhatsApp action that pre-fills the SKU, quantity, selected variation, and KES total for fast support."
+          }
+        ],
+        "deliveryPolicyText": "Nairobi CBD and metropolitan estates are dispatched same-day by dedicated riders. Upcountry deliveries across all 47 counties are shipped via insured courier partners. Returns of unopened or defective items are accepted within 7 days of delivery with the original packaging and order number.",
+        "privacyPolicyText": "Plug Me Accessories collects only the customer details required to fulfill orders, verify M-Pesa transactions, and coordinate delivery across Kenya. Customer phone numbers, addresses, and payment records are strictly protected and never sold to third parties.",
+        "termsText": "All prices are listed in Kenyan Shillings (KES). Inventory is reserved upon order confirmation. M-Pesa and card payments are verified via official payment callbacks before orders are marked as confirmed.",
+        "contactPhone": "",
+        "whatsappNumber": "",
+        "contactEmail": "",
+        "locationAddress": "Nairobi, Kenya",
+        "supportHours": "Monday – Saturday, 8:30 AM – 7:00 PM EAT",
+        "socialLinks": {
+          "instagram": "",
+          "facebook": "",
+          "tiktok": "",
+          "x": ""
+        },
+        "paymentOptionsEnabled": {
+          "mpesaStk": true,
+          "mpesaPaybill": true,
+          "mpesaTill": true,
+          "card": true,
+          "cashOnDelivery": true,
+          "manualVerification": false
+        },
+        "mpesaPaybillNumber": "",
+        "mpesaTillNumber": "",
+        "theme": {
+          "primaryColor": "#16A629",
+          "secondaryColor": "#075C2A",
+          "accentColor": "#D4AF37",
+          "backgroundColor": "#F5F7F5",
+          "textColor": "#1F2923",
+          "displayFont": "Outfit",
+          "bodyFont": "Plus Jakarta Sans",
+          "buttonRadius": "rounded-lg",
+          "productColumns": 4,
+          "categoryLayout": "grid",
+          "headerStyle": "forest",
+          "footerStyle": "forest"
+        },
+        "featuredBrands": [
+          "Anker",
+          "Ugreen",
+          "SoundCore",
+          "Baseus",
+          "Keychron",
+          "Satechi",
+          "TP-Link",
+          "Amazfit"
+        ],
+        "sectionsVisibility": {
+          "showCategoryGrid": true,
+          "showTrending": true,
+          "showNewArrivals": true,
+          "showBestSellers": true,
+          "showFeaturedBrands": true,
+          "showRecommended": true,
+          "showSpecialOffers": true,
+          "showTestimonials": true,
+          "showBlog": true,
+          "showNewsletter": true
+        },
+        "updatedAt": "2026-12-17T12:54:15.303Z"
+      }
+    },
+    {
+      "id": "ver-3529c94f-9a85-4cd0-9d27-4ea5e821c0ac",
+      "savedAt": "2026-12-17T12:54:15.303Z",
+      "actor": "Ben",
+      "content": {
+        "storeName": "PLUG ME ACCESSORIES",
+        "slogan": "POWER YOUR EVERYDAY.",
+        "logoText": "PLUG ME ACCESSORIES",
+        "announcementMessages": [
+          "Welcome to Plug Me Accessories",
+          "Discover the latest gadgets",
+          "Convenient shopping across Kenya",
+          "Secure payment and reliable delivery"
+        ],
+        "heroBanners": [
+          {
+            "id": "hero-1",
+            "campaignType": "Daily Deals",
+            "title": "VoltMax 20,000mAh 65W PD Power Bank & GaN Bundle",
+            "subtitle": "Laptop-grade USB-C Power Delivery backup with 65W UK GaN fast wall plug and 100W braided cable.",
+            "badgeText": "SAVE 14% · DAILY DEAL",
+            "featuredProductId": "prod-gan-65w-powerpack",
+            "productImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "previousPrice": 9500,
+            "discountedPrice": 8200,
+            "ctaText": "Shop Now",
+            "ctaLink": "/product/voltmax-20000mah-65w-pd-power-bank-gan-bundle",
+            "desktopImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "mobileImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 1
+          },
+          {
+            "id": "hero-2",
+            "campaignType": "Best Sellers",
+            "title": "SoundCore Liberty Pro ANC Wireless Earbuds",
+            "subtitle": "Adaptive 48dB active noise cancellation, LDAC studio sound, and 40-hour total battery endurance.",
+            "badgeText": "15% OFF · BEST SELLER",
+            "featuredProductId": "prod-soundcore-anc-earbuds",
+            "productImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "previousPrice": 11200,
+            "discountedPrice": 9500,
+            "ctaText": "Shop Audio Deal",
+            "ctaLink": "/product/soundcore-liberty-pro-anc-wireless-earbuds",
+            "desktopImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "mobileImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 2
+          },
+          {
+            "id": "hero-3",
+            "campaignType": "Weekly Offers",
+            "title": "MagArmor Magnetic Case & 15W Qi2 Charger Kit",
+            "subtitle": "Military-grade magnetic drop protection paired with a genuine 15W Qi2 fast wireless charger.",
+            "badgeText": "WEEKLY OFFER · 14% OFF",
+            "featuredProductId": "prod-iphone15-magsafe-kit",
+            "productImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "previousPrice": 5600,
+            "discountedPrice": 4800,
+            "ctaText": "Shop Phone Kits",
+            "ctaLink": "/category/smartphones-accessories",
+            "desktopImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "mobileImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 3
+          },
+          {
+            "id": "hero-4",
+            "campaignType": "New Arrivals",
+            "title": "Chronos Titanium AMOLED Smartwatch (GPS + Calls)",
+            "subtitle": "Sapphire-glass 1.43-inch AMOLED display with dual-band GPS, Bluetooth calls, and 14-day battery.",
+            "badgeText": "SAVE KES 2,600",
+            "featuredProductId": "prod-titanium-amoled-watch",
+            "productImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "previousPrice": 18500,
+            "discountedPrice": 15900,
+            "ctaText": "Shop Smartwatches",
+            "ctaLink": "/category/smart-gadgets-wearables",
+            "desktopImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "mobileImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 4
+          },
+          {
+            "id": "hero-5",
+            "campaignType": "Flash Sales",
+            "title": "Apex 75% Hot-Swap Mechanical Keyboard & Controller",
+            "subtitle": "Pro-grade gasket mechanical keyboard & low-latency wireless controller bundle stocked in Nairobi.",
+            "badgeText": "FLASH SALE · KES 1,500 OFF",
+            "featuredProductId": "prod-pro-mechanical-gaming-kit",
+            "productImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "previousPrice": 15000,
+            "discountedPrice": 13500,
+            "ctaText": "Grab Flash Deal",
+            "ctaLink": "/special-offers",
+            "desktopImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "mobileImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 5
+          }
+        ],
+        "aboutHeadline": "Built in Nairobi to Power Every Kenyan Workspace, Commute, and Creator Setup",
+        "aboutBody": "Plug Me Accessories is a Nairobi-based electronics and smart gadgets retailer dedicated to authentic hardware, transparent KES pricing, verified warranties, and same-day dispatch across Kenya with future expansion across East Africa.",
+        "faqs": [
+          {
+            "question": "How fast is delivery within Nairobi and across Kenya?",
+            "answer": "Orders confirmed before 4:00 PM EAT within Nairobi CBD and surrounding estates qualify for same-day rider dispatch. Kiambu, Machakos, Kajiado, and upcountry towns arrive within 1–2 business days via trusted parcel partners."
+          },
+          {
+            "question": "How do M-Pesa STK Push payments work at checkout?",
+            "answer": "Enter your Safaricom M-Pesa phone number at checkout and approve the STK Push prompt on your handset. Your order status updates automatically once Safaricom Daraja confirms the transaction."
+          },
+          {
+            "question": "Do Plug Me Accessories products include a warranty?",
+            "answer": "Yes. Every genuine accessory, audio device, and wearable carries a 12 to 24-month official warranty covering manufacturing defects."
+          },
+          {
+            "question": "Can I order directly on WhatsApp or visit for wholesale inquiries?",
+            "answer": "Every product page includes a one-tap Order via WhatsApp action that pre-fills the SKU, quantity, selected variation, and KES total for fast support."
+          }
+        ],
+        "deliveryPolicyText": "Nairobi CBD and metropolitan estates are dispatched same-day by dedicated riders. Upcountry deliveries across all 47 counties are shipped via insured courier partners. Returns of unopened or defective items are accepted within 7 days of delivery with the original packaging and order number.",
+        "privacyPolicyText": "Plug Me Accessories collects only the customer details required to fulfill orders, verify M-Pesa transactions, and coordinate delivery across Kenya. Customer phone numbers, addresses, and payment records are strictly protected and never sold to third parties.",
+        "termsText": "All prices are listed in Kenyan Shillings (KES). Inventory is reserved upon order confirmation. M-Pesa and card payments are verified via official payment callbacks before orders are marked as confirmed.",
+        "contactPhone": "",
+        "whatsappNumber": "",
+        "contactEmail": "",
+        "locationAddress": "Nairobi, Kenya",
+        "supportHours": "Monday – Saturday, 8:30 AM – 7:00 PM EAT",
+        "socialLinks": {
+          "instagram": "",
+          "facebook": "",
+          "tiktok": "",
+          "x": ""
+        },
+        "paymentOptionsEnabled": {
+          "mpesaStk": true,
+          "mpesaPaybill": true,
+          "mpesaTill": true,
+          "card": true,
+          "cashOnDelivery": true,
+          "manualVerification": false
+        },
+        "mpesaPaybillNumber": "",
+        "mpesaTillNumber": "",
+        "theme": {
+          "primaryColor": "#16A629",
+          "secondaryColor": "#075C2A",
+          "accentColor": "#D4AF37",
+          "backgroundColor": "#F5F7F5",
+          "textColor": "#1F2923",
+          "displayFont": "Outfit",
+          "bodyFont": "Plus Jakarta Sans",
+          "buttonRadius": "rounded-lg",
+          "productColumns": 4,
+          "categoryLayout": "grid",
+          "headerStyle": "forest",
+          "footerStyle": "forest"
+        },
+        "featuredBrands": [
+          "Anker",
+          "Ugreen",
+          "SoundCore",
+          "Baseus",
+          "Keychron",
+          "Satechi",
+          "TP-Link",
+          "Amazfit"
+        ],
+        "sectionsVisibility": {
+          "showCategoryGrid": true,
+          "showTrending": true,
+          "showNewArrivals": true,
+          "showBestSellers": true,
+          "showFeaturedBrands": true,
+          "showRecommended": true,
+          "showSpecialOffers": true,
+          "showTestimonials": true,
+          "showBlog": true,
+          "showNewsletter": true
+        },
+        "updatedAt": "2026-12-17T12:40:30.208Z"
+      }
+    },
+    {
+      "id": "ver-3d5456e9-c6d5-453d-a9bf-20183e4431b4",
+      "savedAt": "2026-12-17T12:40:30.208Z",
+      "actor": "Ben",
+      "content": {
+        "storeName": "PLUG ME ACCESSORIES",
+        "slogan": "POWER YOUR EVERYDAY.",
+        "logoText": "PLUG ME ACCESSORIES",
+        "announcementMessages": [
+          "Welcome to Plug Me Accessories",
+          "Discover the latest gadgets",
+          "Convenient shopping across Kenya",
+          "Secure payment and reliable delivery"
+        ],
+        "heroBanners": [
+          {
+            "id": "hero-1",
+            "campaignType": "Daily Deals",
+            "title": "VoltMax 20,000mAh 65W PD Power Bank & GaN Bundle",
+            "subtitle": "Laptop-grade USB-C Power Delivery backup with 65W UK GaN fast wall plug and 100W braided cable.",
+            "badgeText": "SAVE 14% · DAILY DEAL",
+            "featuredProductId": "prod-gan-65w-powerpack",
+            "productImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "previousPrice": 9500,
+            "discountedPrice": 8200,
+            "ctaText": "Shop Now",
+            "ctaLink": "/product/voltmax-20000mah-65w-pd-power-bank-gan-bundle",
+            "desktopImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "mobileImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 1
+          },
+          {
+            "id": "hero-2",
+            "campaignType": "Best Sellers",
+            "title": "SoundCore Liberty Pro ANC Wireless Earbuds",
+            "subtitle": "Adaptive 48dB active noise cancellation, LDAC studio sound, and 40-hour total battery endurance.",
+            "badgeText": "15% OFF · BEST SELLER",
+            "featuredProductId": "prod-soundcore-anc-earbuds",
+            "productImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "previousPrice": 11200,
+            "discountedPrice": 9500,
+            "ctaText": "Shop Audio Deal",
+            "ctaLink": "/product/soundcore-liberty-pro-anc-wireless-earbuds",
+            "desktopImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "mobileImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 2
+          },
+          {
+            "id": "hero-3",
+            "campaignType": "Weekly Offers",
+            "title": "MagArmor Magnetic Case & 15W Qi2 Charger Kit",
+            "subtitle": "Military-grade magnetic drop protection paired with a genuine 15W Qi2 fast wireless charger.",
+            "badgeText": "WEEKLY OFFER · 14% OFF",
+            "featuredProductId": "prod-iphone15-magsafe-kit",
+            "productImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "previousPrice": 5600,
+            "discountedPrice": 4800,
+            "ctaText": "Shop Phone Kits",
+            "ctaLink": "/category/smartphones-accessories",
+            "desktopImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "mobileImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 3
+          },
+          {
+            "id": "hero-4",
+            "campaignType": "New Arrivals",
+            "title": "Chronos Titanium AMOLED Smartwatch (GPS + Calls)",
+            "subtitle": "Sapphire-glass 1.43-inch AMOLED display with dual-band GPS, Bluetooth calls, and 14-day battery.",
+            "badgeText": "SAVE KES 2,600",
+            "featuredProductId": "prod-titanium-amoled-watch",
+            "productImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "previousPrice": 18500,
+            "discountedPrice": 15900,
+            "ctaText": "Shop Smartwatches",
+            "ctaLink": "/category/smart-gadgets-wearables",
+            "desktopImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "mobileImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 4
+          },
+          {
+            "id": "hero-5",
+            "campaignType": "Flash Sales",
+            "title": "Apex 75% Hot-Swap Mechanical Keyboard & Controller",
+            "subtitle": "Pro-grade gasket mechanical keyboard & low-latency wireless controller bundle stocked in Nairobi.",
+            "badgeText": "FLASH SALE · KES 1,500 OFF",
+            "featuredProductId": "prod-pro-mechanical-gaming-kit",
+            "productImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "previousPrice": 15000,
+            "discountedPrice": 13500,
+            "ctaText": "Grab Flash Deal",
+            "ctaLink": "/special-offers",
+            "desktopImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "mobileImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 5
+          }
+        ],
+        "aboutHeadline": "Built in Nairobi to Power Every Kenyan Workspace, Commute, and Creator Setup",
+        "aboutBody": "Plug Me Accessories is a Nairobi-based electronics and smart gadgets retailer dedicated to authentic hardware, transparent KES pricing, verified warranties, and same-day dispatch across Kenya with future expansion across East Africa.",
+        "faqs": [
+          {
+            "question": "How fast is delivery within Nairobi and across Kenya?",
+            "answer": "Orders confirmed before 4:00 PM EAT within Nairobi CBD and surrounding estates qualify for same-day rider dispatch. Kiambu, Machakos, Kajiado, and upcountry towns arrive within 1–2 business days via trusted parcel partners."
+          },
+          {
+            "question": "How do M-Pesa STK Push payments work at checkout?",
+            "answer": "Enter your Safaricom M-Pesa phone number at checkout and approve the STK Push prompt on your handset. Your order status updates automatically once Safaricom Daraja confirms the transaction."
+          },
+          {
+            "question": "Do Plug Me Accessories products include a warranty?",
+            "answer": "Yes. Every genuine accessory, audio device, and wearable carries a 12 to 24-month official warranty covering manufacturing defects."
+          },
+          {
+            "question": "Can I order directly on WhatsApp or visit for wholesale inquiries?",
+            "answer": "Every product page includes a one-tap Order via WhatsApp action that pre-fills the SKU, quantity, selected variation, and KES total for fast support."
+          }
+        ],
+        "deliveryPolicyText": "Nairobi CBD and metropolitan estates are dispatched same-day by dedicated riders. Upcountry deliveries across all 47 counties are shipped via insured courier partners. Returns of unopened or defective items are accepted within 7 days of delivery with the original packaging and order number.",
+        "privacyPolicyText": "Plug Me Accessories collects only the customer details required to fulfill orders, verify M-Pesa transactions, and coordinate delivery across Kenya. Customer phone numbers, addresses, and payment records are strictly protected and never sold to third parties.",
+        "termsText": "All prices are listed in Kenyan Shillings (KES). Inventory is reserved upon order confirmation. M-Pesa and card payments are verified via official payment callbacks before orders are marked as confirmed.",
+        "contactPhone": "",
+        "whatsappNumber": "",
+        "contactEmail": "",
+        "locationAddress": "Nairobi, Kenya",
+        "supportHours": "Monday – Saturday, 8:30 AM – 7:00 PM EAT",
+        "socialLinks": {
+          "instagram": "",
+          "facebook": "",
+          "tiktok": "",
+          "x": ""
+        },
+        "paymentOptionsEnabled": {
+          "mpesaStk": true,
+          "mpesaPaybill": true,
+          "mpesaTill": true,
+          "card": true,
+          "cashOnDelivery": true,
+          "manualVerification": false
+        },
+        "mpesaPaybillNumber": "",
+        "mpesaTillNumber": "",
+        "theme": {
+          "primaryColor": "#16A629",
+          "secondaryColor": "#075C2A",
+          "accentColor": "#D4AF37",
+          "backgroundColor": "#F5F7F5",
+          "textColor": "#1F2923",
+          "displayFont": "Outfit",
+          "bodyFont": "Plus Jakarta Sans",
+          "buttonRadius": "rounded-lg",
+          "productColumns": 4,
+          "categoryLayout": "grid",
+          "headerStyle": "forest",
+          "footerStyle": "forest"
+        },
+        "featuredBrands": [
+          "Anker",
+          "Ugreen",
+          "SoundCore",
+          "Baseus",
+          "Keychron",
+          "Satechi",
+          "TP-Link",
+          "Amazfit"
+        ],
+        "sectionsVisibility": {
+          "showCategoryGrid": true,
+          "showTrending": true,
+          "showNewArrivals": true,
+          "showBestSellers": true,
+          "showFeaturedBrands": true,
+          "showRecommended": true,
+          "showSpecialOffers": true,
+          "showTestimonials": true,
+          "showBlog": true,
+          "showNewsletter": true
+        },
+        "updatedAt": "2026-12-17T12:40:26.042Z"
+      }
+    },
+    {
+      "id": "ver-6874cb0e-a031-4d18-9a66-3ea5befd4a0d",
+      "savedAt": "2026-12-17T12:40:26.042Z",
+      "actor": "Ben",
+      "content": {
+        "storeName": "PLUG ME ACCESSORIES",
+        "slogan": "POWER YOUR EVERYDAY.",
+        "logoText": "PLUG ME ACCESSORIES",
+        "announcementMessages": [
+          "Welcome to Plug Me Accessories",
+          "Discover the latest gadgets",
+          "Convenient shopping across Kenya",
+          "Secure payment and reliable delivery"
+        ],
+        "heroBanners": [
+          {
+            "id": "hero-1",
+            "campaignType": "Daily Deals",
+            "title": "VoltMax 20,000mAh 65W PD Power Bank & GaN Bundle",
+            "subtitle": "Laptop-grade USB-C Power Delivery backup with 65W UK GaN fast wall plug and 100W braided cable.",
+            "badgeText": "SAVE 14% · DAILY DEAL",
+            "featuredProductId": "prod-gan-65w-powerpack",
+            "productImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "previousPrice": 9500,
+            "discountedPrice": 8200,
+            "ctaText": "Shop Now",
+            "ctaLink": "/product/voltmax-20000mah-65w-pd-power-bank-gan-bundle",
+            "desktopImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "mobileImage": "/src/assets/images/hero_power_charging_1797334106770.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 1
+          },
+          {
+            "id": "hero-2",
+            "campaignType": "Best Sellers",
+            "title": "SoundCore Liberty Pro ANC Wireless Earbuds",
+            "subtitle": "Adaptive 48dB active noise cancellation, LDAC studio sound, and 40-hour total battery endurance.",
+            "badgeText": "15% OFF · BEST SELLER",
+            "featuredProductId": "prod-soundcore-anc-earbuds",
+            "productImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "previousPrice": 11200,
+            "discountedPrice": 9500,
+            "ctaText": "Shop Audio Deal",
+            "ctaLink": "/product/soundcore-liberty-pro-anc-wireless-earbuds",
+            "desktopImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "mobileImage": "/src/assets/images/hero_audio_earbuds_1797334107085.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 2
+          },
+          {
+            "id": "hero-3",
+            "campaignType": "Weekly Offers",
+            "title": "MagArmor Magnetic Case & 15W Qi2 Charger Kit",
+            "subtitle": "Military-grade magnetic drop protection paired with a genuine 15W Qi2 fast wireless charger.",
+            "badgeText": "WEEKLY OFFER · 14% OFF",
+            "featuredProductId": "prod-iphone15-magsafe-kit",
+            "productImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "previousPrice": 5600,
+            "discountedPrice": 4800,
+            "ctaText": "Shop Phone Kits",
+            "ctaLink": "/category/smartphones-accessories",
+            "desktopImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "mobileImage": "/src/assets/images/hero_smartphones_flagship_1797334107300.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.52,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 3
+          },
+          {
+            "id": "hero-4",
+            "campaignType": "New Arrivals",
+            "title": "Chronos Titanium AMOLED Smartwatch (GPS + Calls)",
+            "subtitle": "Sapphire-glass 1.43-inch AMOLED display with dual-band GPS, Bluetooth calls, and 14-day battery.",
+            "badgeText": "SAVE KES 2,600",
+            "featuredProductId": "prod-titanium-amoled-watch",
+            "productImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "previousPrice": 18500,
+            "discountedPrice": 15900,
+            "ctaText": "Shop Smartwatches",
+            "ctaLink": "/category/smart-gadgets-wearables",
+            "desktopImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "mobileImage": "/src/assets/images/product_smartwatch_pro_1797334108986.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 4
+          },
+          {
+            "id": "hero-5",
+            "campaignType": "Flash Sales",
+            "title": "Apex 75% Hot-Swap Mechanical Keyboard & Controller",
+            "subtitle": "Pro-grade gasket mechanical keyboard & low-latency wireless controller bundle stocked in Nairobi.",
+            "badgeText": "FLASH SALE · KES 1,500 OFF",
+            "featuredProductId": "prod-pro-mechanical-gaming-kit",
+            "productImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "previousPrice": 15000,
+            "discountedPrice": 13500,
+            "ctaText": "Grab Flash Deal",
+            "ctaLink": "/special-offers",
+            "desktopImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "mobileImage": "/src/assets/images/product_gaming_gear_1797334106859.jpg",
+            "videoUrl": "",
+            "overlayOpacity": 0.55,
+            "startDate": "2026-01-01T00:00:00.000Z",
+            "endDate": "2027-12-31T23:59:59.000Z",
+            "active": true,
+            "sortOrder": 5
+          }
+        ],
+        "aboutHeadline": "Built in Nairobi to Power Every Kenyan Workspace, Commute, and Creator Setup",
+        "aboutBody": "Plug Me Accessories is a Nairobi-based electronics and smart gadgets retailer dedicated to authentic hardware, transparent KES pricing, verified warranties, and same-day dispatch across Kenya with future expansion across East Africa.",
+        "faqs": [
+          {
+            "question": "How fast is delivery within Nairobi and across Kenya?",
+            "answer": "Orders confirmed before 4:00 PM EAT within Nairobi CBD and surrounding estates qualify for same-day rider dispatch. Kiambu, Machakos, Kajiado, and upcountry towns arrive within 1–2 business days via trusted parcel partners."
+          },
+          {
+            "question": "How do M-Pesa STK Push payments work at checkout?",
+            "answer": "Enter your Safaricom M-Pesa phone number at checkout and approve the STK Push prompt on your handset. Your order status updates automatically once Safaricom Daraja confirms the transaction."
+          },
+          {
+            "question": "Do Plug Me Accessories products include a warranty?",
+            "answer": "Yes. Every genuine accessory, audio device, and wearable carries a 12 to 24-month official warranty covering manufacturing defects."
+          },
+          {
+            "question": "Can I order directly on WhatsApp or visit for wholesale inquiries?",
+            "answer": "Every product page includes a one-tap Order via WhatsApp action that pre-fills the SKU, quantity, selected variation, and KES total for fast support."
+          }
+        ],
+        "deliveryPolicyText": "Nairobi CBD and metropolitan estates are dispatched same-day by dedicated riders. Upcountry deliveries across all 47 counties are shipped via insured courier partners. Returns of unopened or defective items are accepted within 7 days of delivery with the original packaging and order number.",
+        "privacyPolicyText": "Plug Me Accessories collects only the customer details required to fulfill orders, verify M-Pesa transactions, and coordinate delivery across Kenya. Customer phone numbers, addresses, and payment records are strictly protected and never sold to third parties.",
+        "termsText": "All prices are listed in Kenyan Shillings (KES). Inventory is reserved upon order confirmation. M-Pesa and card payments are verified via official payment callbacks before orders are marked as confirmed.",
+        "contactPhone": "",
+        "whatsappNumber": "",
+        "contactEmail": "",
+        "locationAddress": "Nairobi, Kenya",
+        "supportHours": "Monday – Saturday, 8:30 AM – 7:00 PM EAT",
+        "socialLinks": {
+          "instagram": "",
+          "facebook": "",
+          "tiktok": "",
+          "x": ""
+        },
+        "paymentOptionsEnabled": {
+          "mpesaStk": true,
+          "mpesaPaybill": true,
+          "mpesaTill": true,
+          "card": true,
+          "cashOnDelivery": true,
+          "manualVerification": false
+        },
+        "mpesaPaybillNumber": "",
+        "mpesaTillNumber": "",
+        "theme": {
+          "primaryColor": "#16A629",
+          "secondaryColor": "#075C2A",
+          "accentColor": "#D4AF37",
+          "backgroundColor": "#F5F7F5",
+          "textColor": "#1F2923",
+          "displayFont": "Outfit",
+          "bodyFont": "Plus Jakarta Sans",
+          "buttonRadius": "rounded-lg",
+          "productColumns": 4,
+          "categoryLayout": "grid",
+          "headerStyle": "forest",
+          "footerStyle": "forest"
+        },
+        "featuredBrands": [
+          "Anker",
+          "Ugreen",
+          "SoundCore",
+          "Baseus",
+          "Keychron",
+          "Satechi",
+          "TP-Link",
+          "Amazfit"
+        ],
+        "sectionsVisibility": {
+          "showCategoryGrid": true,
+          "showTrending": true,
+          "showNewArrivals": true,
+          "showBestSellers": true,
+          "showFeaturedBrands": true,
+          "showRecommended": true,
+          "showSpecialOffers": true,
+          "showTestimonials": true,
+          "showBlog": true,
+          "showNewsletter": true
+        },
+        "updatedAt": "2026-12-17T10:46:23.084Z"
+      }
+    }
+  ],
+  "admins": [
+    {
+      "id": "adm-fbc4457b-01bd-4147-8d1a-20d2e97402e8",
+      "displayName": "Ben",
+      "username": "Ben",
+      "email": "benardolenja@gmail.com",
+      "passwordHash": "4ed8caac4ff227fc95e691a413aba95e735a2cf53870640975565994bfc7775938db62ff013b0c35367f85b20050c508e88ff56cf221b46a493a693ed5c89d33",
+      "passwordSalt": "ad801165a385175874b01664b7851756",
+      "role": "SUPER_ADMIN",
+      "permissions": [
+        "*"
+      ],
+      "active": true,
+      "isOwner": true,
+      "twoFactorEnabled": false,
+      "createdAt": "2026-12-17T11:43:28.862Z",
+      "lastLoginAt": "2026-12-17T13:54:51.265Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "act-56c3e5eb-0443-4aa7-a583-efb82a84b41e",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_PUBLISHED",
+      "details": "Published draft to live storefront",
+      "createdAt": "2026-12-17T13:56:56.675Z"
+    },
+    {
+      "id": "act-e5f15278-79ca-4490-bfba-f6e68e280e32",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_DRAFT_SAVED",
+      "details": "Updated draft website content",
+      "createdAt": "2026-12-17T13:56:56.360Z"
+    },
+    {
+      "id": "act-dca6abf7-47dc-465d-8960-9407951a7e4d",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "MEDIA_IMAGE_UPLOADED",
+      "details": "[Logos] Cropped Website Graphic",
+      "createdAt": "2026-12-17T13:56:49.245Z"
+    },
+    {
+      "id": "act-cf592b94-46f4-4ca0-be3f-fca80de0c038",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "ADMIN_LOGIN",
+      "details": "Signed into dashboard (197.248.82.59)",
+      "createdAt": "2026-12-17T13:54:51.266Z"
+    },
+    {
+      "id": "act-bcb87eb7-ec59-4a99-9852-1237071ee298",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "ADMIN_LOGIN",
+      "details": "Signed into dashboard (197.248.82.59)",
+      "createdAt": "2026-12-17T13:41:29.657Z"
+    },
+    {
+      "id": "act-c9b4a16e-0808-4ff3-8580-647e07bf1658",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_PUBLISHED",
+      "details": "Published draft to live storefront",
+      "createdAt": "2026-12-17T13:34:54.156Z"
+    },
+    {
+      "id": "act-7c2b8e41-3d1f-49e2-a902-4791e604c959",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_DRAFT_SAVED",
+      "details": "Updated draft website content",
+      "createdAt": "2026-12-17T13:34:53.931Z"
+    },
+    {
+      "id": "act-e21761dc-e875-47ef-b066-dd5d7897fe15",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_PUBLISHED",
+      "details": "Published draft to live storefront",
+      "createdAt": "2026-12-17T13:34:46.060Z"
+    },
+    {
+      "id": "act-543789b3-fd97-4ae4-83da-4130f19f0808",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_DRAFT_SAVED",
+      "details": "Updated draft website content",
+      "createdAt": "2026-12-17T13:34:45.766Z"
+    },
+    {
+      "id": "act-216b84dd-4bde-4a72-8975-f77e76749157",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "MEDIA_IMAGE_UPLOADED",
+      "details": "[Logos] Glossy Green PlugMe Accessories Logo",
+      "createdAt": "2026-12-17T13:34:30.007Z"
+    },
+    {
+      "id": "act-ee76fd7a-f5f6-44a3-812e-174ed70d8bf9",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "ADMIN_LOGIN",
+      "details": "Signed into dashboard (197.248.82.59)",
+      "createdAt": "2026-12-17T13:32:19.364Z"
+    },
+    {
+      "id": "act-287f1b96-5298-4add-be4a-9094e8fb089d",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_PUBLISHED",
+      "details": "Published draft to live storefront",
+      "createdAt": "2026-12-17T13:10:47.998Z"
+    },
+    {
+      "id": "act-36feb1de-13b8-4273-873b-db3d87dca42b",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_DRAFT_SAVED",
+      "details": "Updated draft website content",
+      "createdAt": "2026-12-17T13:10:47.658Z"
+    },
+    {
+      "id": "act-f572ad70-420f-4a07-88ba-f8f7f5651e0d",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_PUBLISHED",
+      "details": "Published draft to live storefront",
+      "createdAt": "2026-12-17T13:02:12.915Z"
+    },
+    {
+      "id": "act-d4dae862-c5ed-49e6-9033-bd64e08f8d78",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_DRAFT_SAVED",
+      "details": "Updated draft website content",
+      "createdAt": "2026-12-17T13:02:12.554Z"
+    },
+    {
+      "id": "act-9b9ed147-2666-4be0-8b17-e76046a0cd17",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "ADMIN_LOGIN",
+      "details": "Signed into dashboard (197.248.82.59)",
+      "createdAt": "2026-12-17T12:54:58.243Z"
+    },
+    {
+      "id": "act-f51ecdb8-26a3-4c1d-a1e7-17827036dfc2",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_PUBLISHED",
+      "details": "Published draft to live storefront",
+      "createdAt": "2026-12-17T12:54:15.304Z"
+    },
+    {
+      "id": "act-3bd2216d-1d35-4d83-997d-d14285635ab3",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_DRAFT_SAVED",
+      "details": "Updated draft website content",
+      "createdAt": "2026-12-17T12:54:15.046Z"
+    },
+    {
+      "id": "act-291b7666-6599-4d9f-a9b1-e6b97b5a1b94",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "MEDIA_IMAGE_UPLOADED",
+      "details": "[Logos] Glossy Green PlugMe Accessories Logo",
+      "createdAt": "2026-12-17T12:53:42.424Z"
+    },
+    {
+      "id": "act-04e18713-f6b9-4c20-866a-fdd42be589d7",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "ADMIN_LOGIN",
+      "details": "Signed into dashboard (197.248.82.59)",
+      "createdAt": "2026-12-17T12:46:37.739Z"
+    },
+    {
+      "id": "act-b7c5e359-d3b2-4d42-a733-a3bb80dbbdb1",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "ADMIN_LOGIN",
+      "details": "Signed into dashboard (197.248.82.59)",
+      "createdAt": "2026-12-17T12:40:54.018Z"
+    },
+    {
+      "id": "act-f4702c0d-86ad-4129-bc84-df1f420a262e",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_PUBLISHED",
+      "details": "Published draft to live storefront",
+      "createdAt": "2026-12-17T12:40:30.208Z"
+    },
+    {
+      "id": "act-8ff85b53-2c30-4225-ada3-a702e21bc086",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_DRAFT_SAVED",
+      "details": "Updated draft website content",
+      "createdAt": "2026-12-17T12:40:29.962Z"
+    },
+    {
+      "id": "act-0239be7f-d4e4-423f-8fd7-ae0c0fa8a78a",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_PUBLISHED",
+      "details": "Published draft to live storefront",
+      "createdAt": "2026-12-17T12:40:26.042Z"
+    },
+    {
+      "id": "act-03c11ad5-05ae-4eeb-8301-b7f408ee626c",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "WEBSITE_DRAFT_SAVED",
+      "details": "Updated draft website content",
+      "createdAt": "2026-12-17T12:40:25.786Z"
+    },
+    {
+      "id": "act-fb1bf7b5-ecd5-4676-bac0-977e32d74ae1",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "MEDIA_IMAGE_UPLOADED",
+      "details": "[Logos] Glossy Green PlugMe Accessories Logo",
+      "createdAt": "2026-12-17T12:40:10.499Z"
+    },
+    {
+      "id": "act-9cbfe32a-65f8-4fb7-9c30-109bc94acd33",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "ADMIN_LOGIN",
+      "details": "Signed into dashboard (197.248.82.59)",
+      "createdAt": "2026-12-17T12:32:38.123Z"
+    },
+    {
+      "id": "act-ead6b099-2696-465d-99ba-86527a2ba3fd",
+      "actorUsername": "Ben",
+      "actorRole": "SUPER_ADMIN",
+      "action": "SUPER_ADMIN_ACTIVATED",
+      "details": "Primary Owner Super Admin (benardolenja@gmail.com) verified and activated.",
+      "createdAt": "2026-12-17T11:43:28.862Z"
+    }
+  ],
+  "analyticsEvents": [
+    {
+      "id": "ana-e4ca2e39-e690-469f-a698-fd85965f315c",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/",
+      "pageTitle": "Business Management Dashboard | PLUG ME ACCESSORIES",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 5743,
+      "createdAt": "2026-12-17T13:58:09.973Z"
+    },
+    {
+      "id": "ana-37ffc664-bbb3-4195-a3a7-a99f761f53bc",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/",
+      "pageTitle": "Business Management Dashboard | PLUG ME ACCESSORIES",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 4807,
+      "createdAt": "2026-12-17T13:42:33.741Z"
+    },
+    {
+      "id": "ana-ca98edb2-2d71-4d89-8481-781475591c28",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/",
+      "pageTitle": "PLUG ME ACCESSORIES — POWER YOUR EVERYDAY.",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 4075,
+      "createdAt": "2026-12-17T13:30:20.760Z"
+    },
+    {
+      "id": "ana-77faf715-b322-4f0f-b114-c506f7cc332f",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/account",
+      "pageTitle": "PLUG ME ACCESSORIES — POWER YOUR EVERYDAY.",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 1134,
+      "createdAt": "2026-12-17T12:41:20.260Z"
+    },
+    {
+      "id": "ana-34a4b3f5-35d9-4d46-a139-3177d010017c",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/",
+      "pageTitle": "Business Management Dashboard | PLUG ME ACCESSORIES",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 1118,
+      "createdAt": "2026-12-17T12:41:04.577Z"
+    },
+    {
+      "id": "ana-5612a2c0-892d-4be3-8816-c89c2fcf407b",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/account",
+      "pageTitle": "Contact Us | PLUG ME ACCESSORIES",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 557,
+      "createdAt": "2026-12-17T12:31:43.037Z"
+    },
+    {
+      "id": "ana-67754dc7-6687-4d74-a5b0-f38d24f7c5d8",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/contact",
+      "pageTitle": "New Arrivals | PLUG ME ACCESSORIES",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 539,
+      "createdAt": "2026-12-17T12:31:24.848Z"
+    },
+    {
+      "id": "ana-ac20c259-279c-41f2-aaf1-d55a1562e8ea",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/new-arrivals",
+      "pageTitle": "Daily Deals | PLUG ME ACCESSORIES",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 532,
+      "createdAt": "2026-12-17T12:31:18.304Z"
+    },
+    {
+      "id": "ana-ec65fc91-9b02-4a4a-8941-6fb2daa98bdd",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/daily-deals",
+      "pageTitle": "Shop All Electronics & Gadgets | PLUG ME ACCESSORIES",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 399,
+      "createdAt": "2026-12-17T12:29:05.552Z"
+    },
+    {
+      "id": "ana-ca0492a6-5bb8-48bc-b766-3f797aa953c5",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/shop",
+      "pageTitle": "PLUG ME ACCESSORIES — POWER YOUR EVERYDAY.",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 390,
+      "createdAt": "2026-12-17T12:28:55.992Z"
+    },
+    {
+      "id": "ana-d243c42e-b6a1-4310-843e-6e8289359174",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/",
+      "pageTitle": "PLUG ME ACCESSORIES — POWER YOUR EVERYDAY.",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 376,
+      "createdAt": "2026-12-17T12:28:42.201Z"
+    },
+    {
+      "id": "ana-41a23921-39a6-492d-b98e-b20ee53e6b9a",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/",
+      "pageTitle": "PLUG ME ACCESSORIES — POWER YOUR EVERYDAY.",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 368,
+      "createdAt": "2026-12-17T12:28:34.396Z"
+    },
+    {
+      "id": "ana-37a767fd-d990-42b3-a387-df7876ebf00c",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/",
+      "pageTitle": "PLUG ME ACCESSORIES — POWER YOUR EVERYDAY.",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 115,
+      "createdAt": "2026-12-17T12:24:21.069Z"
+    },
+    {
+      "id": "ana-ad3a02d6-74dd-4b7c-b197-b76b24c160da",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/",
+      "pageTitle": "PLUG ME ACCESSORIES — POWER YOUR EVERYDAY.",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 18,
+      "createdAt": "2026-12-17T12:22:44.115Z"
+    },
+    {
+      "id": "ana-3008d565-fb56-4ddc-b321-b12593d966d5",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "page_view",
+      "path": "/",
+      "pageTitle": "PLUG ME ACCESSORIES — POWER YOUR EVERYDAY.",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 0,
+      "createdAt": "2026-12-17T12:22:26.145Z"
+    },
+    {
+      "id": "ana-092c0a36-a321-46fe-80c1-719d75336657",
+      "visitorId": "vis-0bf90e4db304",
+      "sessionId": "ses-467c95adf561",
+      "isNewVisitor": false,
+      "eventName": "session_start",
+      "path": "/",
+      "pageTitle": "PLUG ME ACCESSORIES — POWER YOUR EVERYDAY.",
+      "deviceType": "desktop",
+      "deviceBrand": "PC / Windows",
+      "deviceModel": "Windows Computer",
+      "os": "Windows",
+      "browser": "Chrome",
+      "browserVersion": "159.0.0.0",
+      "screenResolution": "1366x768",
+      "source": "aistudio.google.com",
+      "sourceCategory": "Google Search",
+      "referrerUrl": "https://aistudio.google.com/",
+      "utmSource": "",
+      "utmMedium": "",
+      "utmCampaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "county": "Nairobi County",
+      "city": "Nairobi",
+      "lat": -1.28,
+      "lng": 36.82,
+      "sessionDurationSec": 0,
+      "createdAt": "2026-12-17T12:22:26.134Z"
+    }
+  ],
+  "mediaLibrary": [
+    {
+      "id": "med-4a31e6c2-3c6e-4c29-8b00-0702f915d393",
+      "folder": "Logos",
+      "title": "Cropped Website Graphic",
+      "originalFilename": "cropped-image.png",
+      "mimeType": "image/png",
+      "mediaType": "image",
+      "url": "/uploads/cropped-image_png_1797515809244_26a831.png",
+      "desktopUrl": "/uploads/cropped-image_png_1797515809244_26a831.png",
+      "mobileUrl": "/uploads/cropped-image_png_mobile_1797515809245_e76e78.png",
+      "width": 800,
+      "height": 450,
+      "sizeBytes": 344831,
+      "objectPosition": "50% 50%",
+      "uploadedBy": "Ben",
+      "createdAt": "2026-12-17T13:56:49.245Z"
+    },
+    {
+      "id": "med-c03c8255-f05c-417d-aff4-adf25b74a350",
+      "folder": "Logos",
+      "title": "Glossy Green PlugMe Accessories Logo",
+      "originalFilename": "Glossy Green PlugMe Accessories Logo.png",
+      "mimeType": "image/png",
+      "mediaType": "image",
+      "url": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797514470006_62bb3b.png",
+      "desktopUrl": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797514470006_62bb3b.png",
+      "mobileUrl": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797514470007_51fda0.png",
+      "width": 800,
+      "height": 450,
+      "sizeBytes": 344831,
+      "objectPosition": "50% 50%",
+      "uploadedBy": "Ben",
+      "createdAt": "2026-12-17T13:34:30.007Z"
+    },
+    {
+      "id": "med-8d536316-ccfb-4c76-9faa-b21ef4bfba21",
+      "folder": "Logos",
+      "title": "Glossy Green PlugMe Accessories Logo",
+      "originalFilename": "Glossy Green PlugMe Accessories Logo.png",
+      "mimeType": "image/png",
+      "mediaType": "image",
+      "url": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797512022423_c92371.png",
+      "desktopUrl": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797512022423_c92371.png",
+      "mobileUrl": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797512022424_bd1d37.png",
+      "width": 800,
+      "height": 450,
+      "sizeBytes": 344831,
+      "objectPosition": "50% 50%",
+      "uploadedBy": "Ben",
+      "createdAt": "2026-12-17T12:53:42.424Z"
+    },
+    {
+      "id": "med-fa278391-a50c-4cba-b75b-e511387545c0",
+      "folder": "Logos",
+      "title": "Glossy Green PlugMe Accessories Logo",
+      "originalFilename": "Glossy Green PlugMe Accessories Logo.png",
+      "mimeType": "image/png",
+      "mediaType": "image",
+      "url": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797511210497_7fb108.png",
+      "desktopUrl": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797511210497_7fb108.png",
+      "mobileUrl": "/uploads/Glossy_Green_PlugMe_Accessories_Logo_png_1797511210499_ba368d.png",
+      "width": 800,
+      "height": 800,
+      "sizeBytes": 591445,
+      "objectPosition": "50% 50%",
+      "uploadedBy": "Ben",
+      "createdAt": "2026-12-17T12:40:10.499Z"
+    }
+  ],
+  "mediaStorageErrors": []
+}

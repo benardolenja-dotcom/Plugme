@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --brand-primary: #16A629;
+    --brand-forest: #075C2A;
+    --brand-lime: #8BCF35;
+    --brand-gold: #D4AF37;
+    --brand-champagne: #E8D5A3;
+    --brand-bg: #F5F7F5;
+    --brand-text: #1F2923;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--brand-bg);
+    color: var(--brand-text);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #E8D5A3 50%, #C59B27 100%);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #E8D5A3 55%, #C59B27 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.green-cta {
+  background-color: var(--brand-primary);
+  color: #ffffff;
+  border: 1px solid rgba(212, 175, 55, 0.85);
+  transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.green-cta:hover:not(:disabled) {
+  background-color: var(--brand-forest);
+  border-color: #D4AF37;
+  box-shadow: 0 4px 14px -4px rgba(7, 92, 42, 0.35);
+}
+
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, #D4AF37 0%, #E8D5A3 45%, transparent 100%);
+}
